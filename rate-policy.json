@@ -1,0 +1,5 @@
+{
+  "schema_version": 1,
+  "limit": 120,
+  "window_seconds": 60
+}

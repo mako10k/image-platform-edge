@@ -1,0 +1,52 @@
+
+> image-platform-edge@0.0.0 ci
+> npm run check && npm run build
+
+
+> image-platform-edge@0.0.0 precheck
+> node scripts/project-rate-policy.mjs
+
+
+> image-platform-edge@0.0.0 check
+> npm run typecheck && npm test
+
+
+> image-platform-edge@0.0.0 typecheck
+> tsc --noEmit
+
+
+> image-platform-edge@0.0.0 test
+> vitest run
+
+
+ RUN  v3.2.7 /home/katsumata-m/image-platform-edge
+
+ ✓ test/rate-policy.test.ts (9 tests) 31ms
+ ✓ test/public-rate-gateway.test.ts (9 tests) 48ms
+ ✓ test/index.test.ts (74 tests) 264ms
+ ❯ test/rate-projection.test.ts (3 tests | 1 failed) 3442ms
+   ✓ Cloudflare deployment projection > assembles changed policy without modifying unrelated provider settings  509ms
+   ✓ Cloudflare deployment projection > keeps an unassembled edit out of raw snapshots without refusing the build  459ms
+   × Cloudflare deployment projection > uses matching settings through raw Wrangler and then the unchanged npm build entrypoint 2472ms
+     → rawModule.createGateway is not a function
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  test/rate-projection.test.ts > Cloudflare deployment projection > uses matching settings through raw Wrangler and then the unchanged npm build entrypoint
+TypeError: rawModule.createGateway is not a function
+ ❯ test/rate-projection.test.ts:67:41
+     65|     const request = () => new Request("https://api.test/healthz", { he…
+     66|     const rawModule = await import(/* @vite-ignore */ pathToFileURL(jo…
+     67|     const rawResponse = await rawModule.createGateway(async () => prin…
+       |                                         ^
+     68|     expect(rawResponse.headers.get("X-Image-Rate-Limit")).toBe(String(…
+     69| 
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed | 3 passed (4)
+      Tests  1 failed | 94 passed (95)
+   Start at  14:04:41
+   Duration  4.22s (transform 623ms, setup 0ms, collect 1.05s, tests 3.79s, environment 1ms, prepare 716ms)
+

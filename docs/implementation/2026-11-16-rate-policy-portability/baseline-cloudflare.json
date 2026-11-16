@@ -1,0 +1,92 @@
+{
+  "observed_at": "2026-11-16T05:04:17.638152+00:00",
+  "account_id": "aa22d9ebf49d126306d9aac2d842584d",
+  "worker": "image-platform-oauth-edge-staging",
+  "configuration_writes": 0,
+  "model_calls": 0,
+  "job_submissions": 0,
+  "reads": [
+    {
+      "path_suffix": "/deployments",
+      "status": 200,
+      "bytes": 3947
+    },
+    {
+      "path_suffix": "/settings",
+      "status": 200,
+      "bytes": 1797
+    },
+    {
+      "path_suffix": "(script)",
+      "status": 200,
+      "bytes": 50784
+    }
+  ],
+  "deployment": {
+    "id": "b73599dd-9552-404b-9b6a-bbef3ce809c0",
+    "source": "api",
+    "strategy": "percentage",
+    "annotations": {
+      "workers/message": "Allow accepted V4 Web origin CORS; preserve JWT...",
+      "workers/triggered_by": "upload"
+    },
+    "versions": [
+      {
+        "version_id": "854e3d9c-2f54-4409-8eab-75b9bea88a0d",
+        "percentage": 100
+      }
+    ],
+    "created_on": "2026-10-06T02:47:33.393734Z"
+  },
+  "bindings": [
+    {
+      "name": "MAX_REQUEST_BYTES",
+      "text": "16777216",
+      "type": "plain_text"
+    },
+    {
+      "name": "MODAL_PROXY_KEY",
+      "type": "secret_text"
+    },
+    {
+      "name": "MODAL_PROXY_SECRET",
+      "type": "secret_text"
+    },
+    {
+      "name": "MODAL_UPSTREAM_URL",
+      "type": "secret_text"
+    },
+    {
+      "name": "RATE_LIMITER",
+      "namespace_id": "1001",
+      "simple": {
+        "limit": 30,
+        "period": 60
+      },
+      "type": "ratelimit"
+    },
+    {
+      "name": "WORKOS_AUDIENCE",
+      "text": "client_01M0F65BD7G48KBFXZ2HT2NQFM",
+      "type": "plain_text"
+    },
+    {
+      "name": "WORKOS_ISSUER",
+      "text": "https://daring-haven-18-staging.authkit.app",
+      "type": "plain_text"
+    },
+    {
+      "name": "WORKOS_JWKS_URL",
+      "text": "https://daring-haven-18-staging.authkit.app/oauth2/jwks",
+      "type": "plain_text"
+    }
+  ],
+  "modules": [
+    {
+      "name": "index.js",
+      "bytes": 50601,
+      "sha256": "cdfd436be769c67e15cc7d31b0b1a58b0b97ef40736318c8447838986957f9c9"
+    }
+  ],
+  "state": "observed"
+}

@@ -1,0 +1,39 @@
+problem P1:
+  |
+    Implement the owner's conditionally authorized provider-independent rate policy
+    and current Cloudflare integration, retaining existing consumers and controls.
+evidence E1:
+  |
+    The owner allowed120/minute implementation/publication for portability.
+    The provider-neutral JSON owns limit/window; the pure module owns identity,
+    admission port and notification. The normal gateway uses a Cloudflare adapter.
+evidence E2:
+  |
+    Normal npm assembly produces the static binding and its notification snapshot.
+    Raw Wrangler snapshots that assembled config and does not reject policy-source drift.
+    No new environment, permission, quota, mandatory wrapper or runtime refusal is added.
+evidence E3:
+  |
+    Post-recovery CI03 has95passing tests, typecheck and standard Wrangler dry-run.
+    The compiled default.fetch tests retain raw120/header120 and update both after
+    ordinary npm assembly. Ten local vectors match the actual published module
+    except authorized public rate headers. These are local transports, not live Jobs.
+evidence E4:
+  |
+    Cloudflare readback at14:04JST shows old854e at100percent and rate30/60,
+    modulecdfd436. No publication has been attempted in this task.
+evidence E5:
+  |
+    Failed fixture imports used Vite's special raw query and could not call module
+    exports. Installed Vite rawRE/load returns file contents as a default string.
+    Changing the query resolved the compiled default.fetch test. The earlier claim
+    that Wrangler removed named exports was contradicted by its actual bundle.
+decision D1 based_on P1,E1,E2,E3,E4,E5:
+  |
+    Local portability integration is verified. Prepare one same-Worker publication
+    with unchanged resources and an existing-workflow parent check before write.
+    Keep public header/CORS/consumer confirmation pending until it actually runs.
+pending U1:
+  |
+    Public code/settings/header readback is pending. General latency percentiles,
+    multi-actor throughput and another provider's implementation are unmeasured.

@@ -1,0 +1,19 @@
+[
+  "rate-policy.json",
+  "package.json",
+  "tsconfig.json",
+  "wrangler.jsonc",
+  "src/index.ts",
+  "src/rate-policy.ts",
+  "src/cloudflare-rate-limit.ts",
+  "src/cloudflare-rate-settings.generated.ts",
+  "src/cors.ts",
+  "scripts/project-rate-policy.mjs",
+  "test/index.test.ts",
+  "test/fixtures/native-v4-evaluation-rubrics-success.json",
+  "test/rate-policy.test.ts",
+  "test/public-rate-gateway.test.ts",
+  "test/rate-projection.test.ts",
+  "contracts/rate-policy.md",
+  "docs/design/rate-policy-portability-20261116.md"
+]

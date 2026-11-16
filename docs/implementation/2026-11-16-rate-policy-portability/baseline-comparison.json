@@ -1,0 +1,70 @@
+{
+  "baseline_sha256": "cdfd436be769c67e15cc7d31b0b1a58b0b97ef40736318c8447838986957f9c9",
+  "candidate_sha256": "f4e9c3eedc99b1523294929c6ea4a67fa9fb2949ffca6497759093d9713e7576",
+  "live_requests": 0,
+  "model_calls": 0,
+  "configuration_writes": 0,
+  "cases": [
+    {
+      "name": "missing bearer",
+      "status": 401,
+      "forwarded": 0,
+      "equivalent_except_authorized_rate_headers": true
+    },
+    {
+      "name": "health read",
+      "status": 202,
+      "forwarded": 1,
+      "equivalent_except_authorized_rate_headers": true
+    },
+    {
+      "name": "V4 upload",
+      "status": 202,
+      "forwarded": 1,
+      "equivalent_except_authorized_rate_headers": true
+    },
+    {
+      "name": "V4 missing scope",
+      "status": 403,
+      "forwarded": 0,
+      "equivalent_except_authorized_rate_headers": true
+    },
+    {
+      "name": "V4 Job read",
+      "status": 202,
+      "forwarded": 1,
+      "equivalent_except_authorized_rate_headers": true
+    },
+    {
+      "name": "existing rate rejection",
+      "status": 429,
+      "forwarded": 0,
+      "equivalent_except_authorized_rate_headers": true
+    },
+    {
+      "name": "revision preflight",
+      "status": 204,
+      "forwarded": 0,
+      "equivalent_except_authorized_rate_headers": true
+    },
+    {
+      "name": "other origin preflight",
+      "status": 403,
+      "forwarded": 0,
+      "equivalent_except_authorized_rate_headers": true
+    },
+    {
+      "name": "legacy forwarding",
+      "status": 202,
+      "forwarded": 1,
+      "equivalent_except_authorized_rate_headers": true
+    },
+    {
+      "name": "existing size rejection",
+      "status": 413,
+      "forwarded": 0,
+      "equivalent_except_authorized_rate_headers": true
+    }
+  ],
+  "verified": true
+}

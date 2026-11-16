@@ -1,0 +1,15 @@
+thought_id: docs-implementation-2026-11-16-rate-policy-portability-implementation
+id_source: file
+status: draft
+draft: thoughts/docs-implementation-2026-11-16-rate-policy-portability-implementation/draft.think
+latest_audit: thoughts/docs-implementation-2026-11-16-rate-policy-portability-implementation/audits/2026-11-16T05-19-42.189Z.json
+next: reuse this thought_id with thought show/history/reflect/delete or dsl audit --id
+document: docs-implementation-2026-11-16-rate-policy-portability-implementation
+engine: 0.1.0
+grammar: 1
+package: 1.4.1
+semantic: status=not_applicable provider=none model=none
+summary: fatal=0 error=0 warning=0 info=1 hint=0
+
+issues:
+- [info] semantic_hint: pending が存在するため、判断の確定度は下げて表示するべきである。 (U1)

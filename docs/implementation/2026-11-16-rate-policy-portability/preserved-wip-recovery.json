@@ -1,0 +1,21 @@
+{
+  "note": "Recovery hashes of the three pre-existing WIP paths. Initial temporary manifest was lost; this is the restart boundary, not reconstructed old bytes.",
+  "paths": [
+    {
+      "path": "docs/deployments/2026-10-05-video-cors/README.md",
+      "sha256": "343fa8aa7bcbd92f9c6b8f65c605c52f4683b7837a7c7054295a3355fa270c7e",
+      "bytes": 4174
+    },
+    {
+      "path": "docs/deployments/2026-10-05-video-cors/r11-candidate.js",
+      "sha256": "cdfd436be769c67e15cc7d31b0b1a58b0b97ef40736318c8447838986957f9c9",
+      "bytes": 50601
+    },
+    {
+      "path": "docs/deployments/2026-10-05-video-cors/r11-readback.json",
+      "sha256": "f8dbf596465d4bf1d45b862f6b52657af6dfdce8f91ddfe90ad32c90ffab0ea9",
+      "bytes": 686
+    }
+  ],
+  "ordinary_index_diff": []
+}

@@ -1,0 +1,52 @@
+
+> image-platform-edge@0.0.0 ci
+> npm run check && npm run build
+
+
+> image-platform-edge@0.0.0 precheck
+> node scripts/project-rate-policy.mjs
+
+
+> image-platform-edge@0.0.0 check
+> npm run typecheck && npm test
+
+
+> image-platform-edge@0.0.0 typecheck
+> tsc --noEmit
+
+
+> image-platform-edge@0.0.0 test
+> vitest run
+
+
+ RUN  v3.2.7 /home/katsumata-m/image-platform-edge
+
+ ✓ test/rate-policy.test.ts (9 tests) 28ms
+ ✓ test/public-rate-gateway.test.ts (9 tests) 42ms
+ ✓ test/index.test.ts (74 tests) 217ms
+ ❯ test/rate-projection.test.ts (3 tests | 1 failed) 2608ms
+   ✓ Cloudflare deployment projection > assembles changed policy without modifying unrelated provider settings  477ms
+   ✓ Cloudflare deployment projection > keeps an unassembled edit out of raw snapshots without refusing the build  374ms
+   × Cloudflare deployment projection > uses matching settings through raw Wrangler and then the unchanged npm build entrypoint 1755ms
+     → rawModule.default.fetch is not a function
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  test/rate-projection.test.ts > Cloudflare deployment projection > uses matching settings through raw Wrangler and then the unchanged npm build entrypoint
+TypeError: rawModule.default.fetch is not a function
+ ❯ test/rate-projection.test.ts:79:49
+     77|     const request = () => new Request("https://api.test/healthz", { he…
+     78|     const rawModule = await import(/* @vite-ignore */ pathToFileURL(jo…
+     79|     const rawResponse = await rawModule.default.fetch(request(), envir…
+       |                                                 ^
+     80|     expect(rawResponse.status).toBe(200);
+     81|     expect(rawResponse.headers.get("X-Image-Rate-Limit")).toBe(String(…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed | 3 passed (4)
+      Tests  1 failed | 94 passed (95)
+   Start at  14:06:12
+   Duration  3.21s (transform 330ms, setup 0ms, collect 684ms, tests 2.89s, environment 1ms, prepare 689ms)
+
