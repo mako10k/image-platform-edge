@@ -1,0 +1,251 @@
+{
+  "request_id": "RATE_POLICY_PORTABILITY_20261116",
+  "stage": "authorized_execution",
+  "release_outcomes": [
+    "PORTABLE_RATE_POLICY",
+    "EDGE_POLICY_ADAPTER",
+    "WEB_POLICY_CONSUMER",
+    "PUBLIC_READBACK"
+  ],
+  "outcomes": [
+    {
+      "id": "PORTABLE_RATE_POLICY",
+      "authority": {
+        "status": "ready",
+        "evidence": [
+          "request.json exact conditional owner approval and current restart instruction"
+        ]
+      },
+      "design": {
+        "status": "ready",
+        "evidence": [
+          "Edge contracts/rate-policy.md and docs/design/rate-policy-portability-20261116.md",
+          "Provider-neutral JSON/pure contract; CFadapter and generated effective snapshot; no new raw refusal gate"
+        ]
+      },
+      "implementation": {
+        "status": "ready",
+        "evidence": [
+          "Edge sourcee53703acac774ec85ad00da1cbed7e245062ae88;17runtime inputs/32selected paths Git-current bytes match",
+          "Candidate module SHA f4e9c3eedc99b1523294929c6ea4a67fa9fb2949ffca6497759093d9713e7576",
+          "Pure policy/CFport/effective snapshot, standard npm/raw deploy paths retained; unapproved rawcheck removed",
+          "Web product80inputs match public6d0; test-only4paths, no Web deploy"
+        ]
+      },
+      "verification": {
+        "status": "ready",
+        "evidence": [
+          "New Edge95pass/typecheck/standard dryrun;10input actual baseline comparison",
+          "New Web43unit/39browser/lint pass; pre-interruption fullCI final exit unknown and not claimed",
+          "Independent local, source, packet and recovery audit mandatory findings0",
+          "SealGraph release manifest10entries aggregateac3dba62e2221398854f52cca83565f0f9bff5ccd71c557440974f3a9821ae29",
+          "Library standalone browser reader and coordinator replay reviewed; token not persisted"
+        ]
+      }
+    },
+    {
+      "id": "EDGE_POLICY_ADAPTER",
+      "authority": {
+        "status": "ready",
+        "evidence": [
+          "request.json exact conditional owner approval and current restart instruction"
+        ]
+      },
+      "design": {
+        "status": "ready",
+        "evidence": [
+          "Edge contracts/rate-policy.md and docs/design/rate-policy-portability-20261116.md",
+          "Provider-neutral JSON/pure contract; CFadapter and generated effective snapshot; no new raw refusal gate"
+        ]
+      },
+      "implementation": {
+        "status": "ready",
+        "evidence": [
+          "Edge sourcee53703acac774ec85ad00da1cbed7e245062ae88;17runtime inputs/32selected paths Git-current bytes match",
+          "Candidate module SHA f4e9c3eedc99b1523294929c6ea4a67fa9fb2949ffca6497759093d9713e7576",
+          "Pure policy/CFport/effective snapshot, standard npm/raw deploy paths retained; unapproved rawcheck removed",
+          "Web product80inputs match public6d0; test-only4paths, no Web deploy"
+        ]
+      },
+      "verification": {
+        "status": "ready",
+        "evidence": [
+          "New Edge95pass/typecheck/standard dryrun;10input actual baseline comparison",
+          "New Web43unit/39browser/lint pass; pre-interruption fullCI final exit unknown and not claimed",
+          "Independent local, source, packet and recovery audit mandatory findings0",
+          "SealGraph release manifest10entries aggregateac3dba62e2221398854f52cca83565f0f9bff5ccd71c557440974f3a9821ae29",
+          "Library standalone browser reader and coordinator replay reviewed; token not persisted"
+        ]
+      }
+    },
+    {
+      "id": "WEB_POLICY_CONSUMER",
+      "authority": {
+        "status": "ready",
+        "evidence": [
+          "request.json exact conditional owner approval and current restart instruction"
+        ]
+      },
+      "design": {
+        "status": "ready",
+        "evidence": [
+          "Edge contracts/rate-policy.md and docs/design/rate-policy-portability-20261116.md",
+          "Provider-neutral JSON/pure contract; CFadapter and generated effective snapshot; no new raw refusal gate"
+        ]
+      },
+      "implementation": {
+        "status": "ready",
+        "evidence": [
+          "Edge sourcee53703acac774ec85ad00da1cbed7e245062ae88;17runtime inputs/32selected paths Git-current bytes match",
+          "Candidate module SHA f4e9c3eedc99b1523294929c6ea4a67fa9fb2949ffca6497759093d9713e7576",
+          "Pure policy/CFport/effective snapshot, standard npm/raw deploy paths retained; unapproved rawcheck removed",
+          "Web product80inputs match public6d0; test-only4paths, no Web deploy"
+        ]
+      },
+      "verification": {
+        "status": "ready",
+        "evidence": [
+          "New Edge95pass/typecheck/standard dryrun;10input actual baseline comparison",
+          "New Web43unit/39browser/lint pass; pre-interruption fullCI final exit unknown and not claimed",
+          "Independent local, source, packet and recovery audit mandatory findings0",
+          "SealGraph release manifest10entries aggregateac3dba62e2221398854f52cca83565f0f9bff5ccd71c557440974f3a9821ae29",
+          "Library standalone browser reader and coordinator replay reviewed; token not persisted"
+        ]
+      }
+    },
+    {
+      "id": "PUBLIC_READBACK",
+      "authority": {
+        "status": "ready",
+        "evidence": [
+          "request.json exact conditional owner approval and current restart instruction"
+        ]
+      },
+      "design": {
+        "status": "ready",
+        "evidence": [
+          "Edge contracts/rate-policy.md and docs/design/rate-policy-portability-20261116.md",
+          "Provider-neutral JSON/pure contract; CFadapter and generated effective snapshot; no new raw refusal gate"
+        ]
+      },
+      "implementation": {
+        "status": "ready",
+        "evidence": [
+          "Edge sourcee53703acac774ec85ad00da1cbed7e245062ae88;17runtime inputs/32selected paths Git-current bytes match",
+          "Candidate module SHA f4e9c3eedc99b1523294929c6ea4a67fa9fb2949ffca6497759093d9713e7576",
+          "Pure policy/CFport/effective snapshot, standard npm/raw deploy paths retained; unapproved rawcheck removed",
+          "Web product80inputs match public6d0; test-only4paths, no Web deploy"
+        ]
+      },
+      "verification": {
+        "status": "ready",
+        "evidence": [
+          "New Edge95pass/typecheck/standard dryrun;10input actual baseline comparison",
+          "New Web43unit/39browser/lint pass; pre-interruption fullCI final exit unknown and not claimed",
+          "Independent local, source, packet and recovery audit mandatory findings0",
+          "SealGraph release manifest10entries aggregateac3dba62e2221398854f52cca83565f0f9bff5ccd71c557440974f3a9821ae29",
+          "Library standalone browser reader and coordinator replay reviewed; token not persisted"
+        ]
+      }
+    }
+  ],
+  "authorization_source": {
+    "original": {
+      "kind": "user_original",
+      "text": "APIの応答短縮とレート制限を緩和したいです。\nコールドスタートは時間がかかってもよいです。"
+    },
+    "condition": {
+      "question": "まず120件／分への緩和と、Edge・Webの共通設定連携を実装し、公開反映・少数の読み取り検証まで進めますか？ 初期15分の調査を超え、追加2〜3時間の見込みです。API/DB/通信の費用は実利用量に応じて増え得ます。GPU実行枠・DB内部制限・認証は変更しません。AGENTS.mdの予算超過時の確認に従っています。",
+      "answer": "インフラ非依存化をすすめるためのポータビリティ実装のためというのであれば許可。",
+      "shared_interpretation": "レートpolicy正本と公開通知契約を基盤から分離。現Cloudflareadapterのbindingと通知を共通policyから組立し、Webは既存の基盤非依存通知に追随。120/60sは初期値。未来provider実装や全API/DB移植完了とはしない。"
+    },
+    "restart": {
+      "source": "Current user recovery instruction, targetturn01a1e284-1396-7cf3-80e5-25b1e5be5ef5",
+      "text": "中断前の最後の実変更と現在artifact/processを先に照合し、実施済み操作を盲目再送せず、未完の既許可作業を元ownerとして再開してください。新外部write権限・追加制御は付与しません。",
+      "wsl_owner": "01a1e2b4-300d-7742-a0ad-60f089839c58",
+      "existing_root": "01a1b0ad-b1ad-7493-9eae-230d7ac2ccd2"
+    }
+  },
+  "actions": {
+    "edge_candidate": {
+      "account_id": "aa22d9ebf49d126306d9aac2d842584d",
+      "worker": "image-platform-oauth-edge-staging",
+      "public_origin": "https://api-staging.image.mk10.org",
+      "source_commit": "e53703acac774ec85ad00da1cbed7e245062ae88",
+      "source_manifest_sha256": "c24a1228fe377319da611cf9c30b9e14b327dbd12a502e22bc19ae538a8d0bca",
+      "candidate_sha256": "f4e9c3eedc99b1523294929c6ea4a67fa9fb2949ffca6497759093d9713e7576",
+      "baseline_sha256": "cdfd436be769c67e15cc7d31b0b1a58b0b97ef40736318c8447838986957f9c9",
+      "baseline_version": "854e3d9c-2f54-4409-8eab-75b9bea88a0d",
+      "rate": {
+        "limit": 120,
+        "period": 60
+      },
+      "maximum_script_uploads": 1,
+      "maximum_confirmed_failure_restorations": 1,
+      "fallback_mode": "code-only restore cdfd; retain authorized rate120/60; notification absent and consumer-followup pending",
+      "secret_changes": 0,
+      "route_dns_writes": 0,
+      "oauth_writes": 0,
+      "model_calls": 0,
+      "job_submissions": 0,
+      "database_writes": 0,
+      "browser_GET_owner": "/root/library_upload",
+      "browser_GET_maximum": 1,
+      "parent_request": "/home/katsumata-m/.codex/worktrees/semantic-quality-20261112/image/docs/implementation/2026-11-16-rate-portability-recovery/parent/request.json",
+      "parent_readiness": "/home/katsumata-m/.codex/worktrees/semantic-quality-20261112/image/docs/implementation/2026-11-16-rate-portability-recovery/parent/readiness.json",
+      "checker": "/home/katsumata-m/.codex/worktrees/semantic-quality-20261112/image/scripts/check_release_readiness.py"
+    },
+    "web_deployments": 0,
+    "browser_read": "one authenticated health GET with standard CORS preflight; token in memory only",
+    "consumer_replay": "actual notification into existing coordinator, no new live requests",
+    "gpu_calls": 0,
+    "job_submissions": 0,
+    "database_writes": 0,
+    "auth_config_writes": 0,
+    "rate_target": {
+      "limit": 120,
+      "window_seconds": 60,
+      "actor_scope": "existing organization+subject",
+      "namespace": "1001"
+    },
+    "baseline": {
+      "version": "854e3d9c-2f54-4409-8eab-75b9bea88a0d",
+      "module_sha256": "cdfd436be769c67e15cc7d31b0b1a58b0b97ef40736318c8447838986957f9c9",
+      "configured_rate": "30/60"
+    },
+    "write_bound": "One first same-Worker publication after fresh baseline verification; at most one confirmed-code-failure old-code restoration retaining approved120. No Web redeploy.",
+    "edge_release_manifest": "/home/katsumata-m/image-platform-edge/docs/implementation/2026-11-16-rate-policy-portability/release-manifest.json",
+    "recovery": {
+      "mode": "code_only_preserve_approved_rate",
+      "trigger": "confirmed primary code publication failure; operator verifies actual state first",
+      "source_sha256": "cdfd436be769c67e15cc7d31b0b1a58b0b97ef40736318c8447838986957f9c9",
+      "rate": {
+        "limit": 120,
+        "window_seconds": 60
+      },
+      "maximum_recovery_uploads": 1,
+      "meaning": "Restore old known code but retain the already approved120 policy; not restoration of the original30 binding. Learned120 clients remain aligned; fresh sessions remain conservative30 without notification. Public portability outcomes remain unmet during recovery.",
+      "rate_capacity_problem": "Do not claim code restoration resolves rate-related overload; return actual evidence for owner decision instead.",
+      "new_ui_reset_or_auth_control": false
+    }
+  },
+  "budget": {
+    "started_observed_at": "2026-11-16T13:16:06+09:00",
+    "provisional_end": "2026-11-16T16:16:06+09:00",
+    "implementation_hours": [
+      2,
+      3
+    ],
+    "shared_day_end": "2026-11-16T18:02:13+09:00",
+    "restart_does_not_reset_budget": true
+  },
+  "post_execution": {
+    "PORTABLE_RATE_POLICY": "local verified, public pending",
+    "EDGE_POLICY_ADAPTER": "local verified, public pending",
+    "WEB_POLICY_CONSUMER": "local verified, actual browser pending",
+    "PUBLIC_READBACK": "pending"
+  },
+  "verification_meaning": "ready represents evidenced execution prerequisites, not prior completion of public outcomes.",
+  "execution_boundary": "Current854e/30/CDFD baseline confirmed after restart; publisher checks current source/settings and this parent before first PUT. Public results remain post_execution pending.",
+  "parent_reconstructed_after_wsl": true
+}

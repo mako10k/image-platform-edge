@@ -1,0 +1,9 @@
+{
+  "evidence": "Actual public browser header values replayed through existing RequestCoordinator.observe with a local clock; no new HTTP or human login",
+  "advertisedLimit": 120,
+  "advertisedWindowSeconds": 60,
+  "oldNextStartMs": 4189,
+  "newNextStartMs": 1583,
+  "normalIntervalMs": 783,
+  "previousStartsRetained": true
+}

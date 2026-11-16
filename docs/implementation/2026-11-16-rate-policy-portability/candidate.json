@@ -1,0 +1,28 @@
+{
+  "account_id": "aa22d9ebf49d126306d9aac2d842584d",
+  "worker": "image-platform-oauth-edge-staging",
+  "public_origin": "https://api-staging.image.mk10.org",
+  "source_commit": "e53703acac774ec85ad00da1cbed7e245062ae88",
+  "source_manifest_sha256": "c24a1228fe377319da611cf9c30b9e14b327dbd12a502e22bc19ae538a8d0bca",
+  "candidate_sha256": "f4e9c3eedc99b1523294929c6ea4a67fa9fb2949ffca6497759093d9713e7576",
+  "baseline_sha256": "cdfd436be769c67e15cc7d31b0b1a58b0b97ef40736318c8447838986957f9c9",
+  "baseline_version": "854e3d9c-2f54-4409-8eab-75b9bea88a0d",
+  "rate": {
+    "limit": 120,
+    "period": 60
+  },
+  "maximum_script_uploads": 1,
+  "maximum_confirmed_failure_restorations": 1,
+  "fallback_mode": "code-only restore cdfd; retain authorized rate120/60; notification absent and consumer-followup pending",
+  "secret_changes": 0,
+  "route_dns_writes": 0,
+  "oauth_writes": 0,
+  "model_calls": 0,
+  "job_submissions": 0,
+  "database_writes": 0,
+  "browser_GET_owner": "/root/library_upload",
+  "browser_GET_maximum": 1,
+  "parent_request": "/home/katsumata-m/.codex/worktrees/semantic-quality-20261112/image/docs/implementation/2026-11-16-rate-portability-recovery/parent/request.json",
+  "parent_readiness": "/home/katsumata-m/.codex/worktrees/semantic-quality-20261112/image/docs/implementation/2026-11-16-rate-portability-recovery/parent/readiness.json",
+  "checker": "/home/katsumata-m/.codex/worktrees/semantic-quality-20261112/image/scripts/check_release_readiness.py"
+}

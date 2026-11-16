@@ -1,0 +1,24 @@
+thought_id: docs-implementation-2026-11-16-rate-policy-portability-publication
+id_source: file
+status: draft
+draft: thoughts/docs-implementation-2026-11-16-rate-policy-portability-publication/draft.think
+latest_audit: thoughts/docs-implementation-2026-11-16-rate-policy-portability-publication/audits/2026-11-16T05-41-25.673Z.json
+next: reuse this thought_id with thought show/history/reflect/delete or dsl audit --id
+document: docs-implementation-2026-11-16-rate-policy-portability-publication
+engine: 0.1.0
+grammar: 1
+package: 1.4.1
+semantic: status=not_applicable provider=none model=none
+summary: fatal=0 error=0 warning=0 info=1 hint=1
+
+issues:
+- [hint] semantic_hint: problem P1 は block text が 1 行のみであり、quoted line に簡略化できる。 (P1)
+  rationale: block text は複数行本文や quote を避けたい本文に寄せると、短文との読み分けが安定する。
+  suggestion: 1 行本文で足りるなら quoted line を使う。
+  syntax_help: llmthink dsl help syntax detail
+  syntax_guidance:
+    短い本文は quoted line を使う。
+    例:
+    problem P1:
+      "短い本文"
+- [info] semantic_hint: pending が存在するため、判断の確定度は下げて表示するべきである。 (U1)

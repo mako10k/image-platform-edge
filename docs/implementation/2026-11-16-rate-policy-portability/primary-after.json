@@ -1,0 +1,83 @@
+{
+  "observed_at": "2026-11-16T05:34:14.657689+00:00",
+  "versions": [
+    {
+      "version_id": "bca05449-88ac-4c73-ab80-8afb2bd90578",
+      "percentage": 100
+    }
+  ],
+  "module_sha256": "f4e9c3eedc99b1523294929c6ea4a67fa9fb2949ffca6497759093d9713e7576",
+  "settings": {
+    "placement": {},
+    "compatibility_date": "2026-08-20",
+    "compatibility_flags": [],
+    "usage_model": "standard",
+    "tags": [],
+    "tail_consumers": [],
+    "logpush": false,
+    "observability": {
+      "enabled": true,
+      "head_sampling_rate": 0,
+      "redact_query_string": false,
+      "logs": {
+        "enabled": true,
+        "head_sampling_rate": 0,
+        "persist": true,
+        "invocation_logs": true
+      },
+      "traces": {
+        "enabled": false,
+        "persist": true,
+        "head_sampling_rate": 0
+      }
+    },
+    "annotations": {
+      "workers/message": "Allow accepted V4 Web origin CORS; preserve JWT and private origin",
+      "workers/triggered_by": "upload"
+    },
+    "bindings": [
+      {
+        "name": "MAX_REQUEST_BYTES",
+        "text": "16777216",
+        "type": "plain_text"
+      },
+      {
+        "name": "MODAL_PROXY_KEY",
+        "type": "secret_text"
+      },
+      {
+        "name": "MODAL_PROXY_SECRET",
+        "type": "secret_text"
+      },
+      {
+        "name": "MODAL_UPSTREAM_URL",
+        "type": "secret_text"
+      },
+      {
+        "name": "RATE_LIMITER",
+        "namespace_id": "1001",
+        "simple": {
+          "limit": 120,
+          "period": 60
+        },
+        "type": "ratelimit"
+      },
+      {
+        "name": "WORKOS_AUDIENCE",
+        "text": "client_01M0F65BD7G48KBFXZ2HT2NQFM",
+        "type": "plain_text"
+      },
+      {
+        "name": "WORKOS_ISSUER",
+        "text": "https://daring-haven-18-staging.authkit.app",
+        "type": "plain_text"
+      },
+      {
+        "name": "WORKOS_JWKS_URL",
+        "text": "https://daring-haven-18-staging.authkit.app/oauth2/jwks",
+        "type": "plain_text"
+      }
+    ]
+  },
+  "writes": 0
+}

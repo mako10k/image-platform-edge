@@ -1,0 +1,95 @@
+{
+  "id": "RATE_POLICY_PORTABILITY_20261116",
+  "record_kind": "reconstructed_after_wsl_restart",
+  "original_bytes_restored": false,
+  "original_record_path": "/tmp/image-rate-portability-20261116/request.json",
+  "source": {
+    "kind": "user_original",
+    "text": "APIの応答短縮とレート制限を緩和したいです。\nコールドスタートは時間がかかってもよいです。"
+  },
+  "authorization": {
+    "question": "まず120件／分への緩和と、Edge・Webの共通設定連携を実装し、公開反映・少数の読み取り検証まで進めますか？ 初期15分の調査を超え、追加2〜3時間の見込みです。API/DB/通信の費用は実利用量に応じて増え得ます。GPU実行枠・DB内部制限・認証は変更しません。AGENTS.mdの予算超過時の確認に従っています。",
+    "answer": "インフラ非依存化をすすめるためのポータビリティ実装のためというのであれば許可。",
+    "shared_interpretation": "レートpolicy正本と公開通知契約を基盤から分離。現Cloudflareadapterのbindingと通知を共通policyから組立し、Webは既存の基盤非依存通知に追随。120/60sは初期値。未来provider実装や全API/DB移植完了とはしない。"
+  },
+  "restart_authority": {
+    "source": "Current user recovery instruction, targetturn01a1e284-1396-7cf3-80e5-25b1e5be5ef5",
+    "text": "中断前の最後の実変更と現在artifact/processを先に照合し、実施済み操作を盲目再送せず、未完の既許可作業を元ownerとして再開してください。新外部write権限・追加制御は付与しません。",
+    "wsl_owner": "01a1e2b4-300d-7742-a0ad-60f089839c58",
+    "existing_root": "01a1b0ad-b1ad-7493-9eae-230d7ac2ccd2"
+  },
+  "outcomes": [
+    {
+      "id": "PORTABLE_RATE_POLICY",
+      "behavior": "provider非依存limit/window policyと通知意味を実装し現在の実動経路へ接続する",
+      "constraints": "3定数手同期/未来provider完成偽装/新quotaや認可gate無し",
+      "mechanism": "JSON正本/pure rate-policy/既存CFadapter分離"
+    },
+    {
+      "id": "EDGE_POLICY_ADAPTER",
+      "behavior": "現公開V4/CORS/認証/転送を維持しbinding120/60と共通N/W通知を同じ実効設定へ接続する",
+      "constraints": "既存標準npm check/buildとrawWrangler維持、新必須wrapper/拒否check無し、org+subjectキー/ns1001維持",
+      "mechanism": "通常npmでpolicy→binding+snapshot、rawcustombuildは既存binding→snapshotのみ"
+    },
+    {
+      "id": "WEB_POLICY_CONSUMER",
+      "behavior": "既存Webが共通header通知へ追随しqueue/inflight/429/bootstrap/保存ledger契約を保つ",
+      "constraints": "fallback30の120手同期/不要製品変更や再配布無し",
+      "mechanism": "既存observe/configure/pump回帰と実公開通知の適用"
+    },
+    {
+      "id": "PUBLIC_READBACK",
+      "behavior": "必要なEdge公開1回と少数RO/browserの実通知値/consumer適用を確認する",
+      "constraints": "GPU/新Job/DBwrite/auth変更/負荷試験0、性能SLAや一般throughput保証無し",
+      "mechanism": "固定source/親ready/Edge更新≤1・復帰≤1/実version-binding-code-CORS読戻し"
+    }
+  ],
+  "roles": {
+    "edge_writer": "/root/semantic_search",
+    "web_writer": "/root/library_upload",
+    "independent_auditor": "/root/upload_search_audit",
+    "parent_plan_writer": "/root"
+  },
+  "budget": {
+    "started_observed_at": "2026-11-16T13:16:06+09:00",
+    "provisional_end": "2026-11-16T16:16:06+09:00",
+    "implementation_hours": [
+      2,
+      3
+    ],
+    "shared_day_end": "2026-11-16T18:02:13+09:00",
+    "restart_does_not_reset_budget": true
+  },
+  "recovery_observation": {
+    "at": "2026-11-16T14:04:17+09:00",
+    "old_tmp_evidence": "missing after WSL restart",
+    "surviving_plan_sha256": "ea74c7a6e593a0d9984bd7d3dc3686915747ebd39c3e4aa6add841e942a99d52",
+    "baseline_version": "854e3d9c-2f54-4409-8eab-75b9bea88a0d",
+    "baseline_rate": "30/60",
+    "baseline_namespace": "1001",
+    "baseline_module_sha256": "cdfd436be769c67e15cc7d31b0b1a58b0b97ef40736318c8447838986957f9c9",
+    "baseline_module_bytes": 50601,
+    "deployment_of_this_work": "not performed, confirmed by live RO",
+    "baseline_evidence": "/home/katsumata-m/image-platform-edge/docs/implementation/2026-11-16-rate-policy-portability/"
+  },
+  "phase": "fixed_local_and_packet_verified",
+  "unresolved": [
+    "Focused bundle fixture and current Edge CI/audit",
+    "Web unfinished browser cases, old final CI exit unknown",
+    "Fixed sources/candidates and reconstructed parent readiness",
+    "Authorized one-time Edge publication/readback, consumer browser test and selected preservation"
+  ],
+  "recovery_plan": {
+    "mode": "code_only_preserve_approved_rate",
+    "trigger": "confirmed primary code publication failure; operator verifies actual state first",
+    "source_sha256": "cdfd436be769c67e15cc7d31b0b1a58b0b97ef40736318c8447838986957f9c9",
+    "rate": {
+      "limit": 120,
+      "window_seconds": 60
+    },
+    "maximum_recovery_uploads": 1,
+    "meaning": "Restore old known code but retain the already approved120 policy; not restoration of the original30 binding. Learned120 clients remain aligned; fresh sessions remain conservative30 without notification. Public portability outcomes remain unmet during recovery.",
+    "rate_capacity_problem": "Do not claim code restoration resolves rate-related overload; return actual evidence for owner decision instead.",
+    "new_ui_reset_or_auth_control": false
+  }
+}

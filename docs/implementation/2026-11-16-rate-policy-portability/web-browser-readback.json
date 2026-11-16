@@ -1,0 +1,32 @@
+{
+  "observed": {
+    "status": 200,
+    "responseHeadersAfterMs": 9375.900000000373,
+    "limit": "120",
+    "windowSeconds": "60",
+    "requestId": "39077ba8-9358-48ee-a8ec-2517214c3534"
+  },
+  "apiRequests": [
+    {
+      "method": "GET",
+      "path": "/healthz"
+    },
+    {
+      "method": "OPTIONS",
+      "path": "/healthz"
+    }
+  ],
+  "trace": false,
+  "har": false,
+  "video": false,
+  "storageState": false,
+  "humanLogin": false,
+  "productJobSubmissions": 0,
+  "checked_at": "2026-11-16T05:35:40.425027+00:00",
+  "exit_code": 0,
+  "token_values_in_evidence": false,
+  "client_id": "client_01M0FA925EG2RF318S0SM70AMV",
+  "scope": "artifacts:read",
+  "model_calls": 0,
+  "configuration_writes": 0
+}

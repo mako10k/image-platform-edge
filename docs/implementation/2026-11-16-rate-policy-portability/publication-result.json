@@ -1,0 +1,28 @@
+{
+  "state": "verified",
+  "source_commit": "e53703acac774ec85ad00da1cbed7e245062ae88",
+  "candidate_sha256": "f4e9c3eedc99b1523294929c6ea4a67fa9fb2949ffca6497759093d9713e7576",
+  "edge_version": "bca05449-88ac-4c73-ab80-8afb2bd90578",
+  "edge_percentage": 100,
+  "rate_limit": 120,
+  "window_seconds": 60,
+  "namespace_id": "1001",
+  "source_readback_verified": true,
+  "settings_readback_verified": true,
+  "script_uploads": 1,
+  "fallback_uploads": 0,
+  "web_deployments": 0,
+  "modal_deployments": 0,
+  "gpu_model_calls": 0,
+  "new_jobs": 0,
+  "database_writes": 0,
+  "auth_configuration_writes": 0,
+  "public_readback_source": "web-browser-readback.json",
+  "consumer_application_source": "web-consumer-readback.json",
+  "limitations": [
+    "Single authenticated health read is not a warm latency or throughput benchmark.",
+    "Another provider backend and full infrastructure migration are not implemented.",
+    "Code-only recovery retains120 but lacks rate notification and is not full outcome completion."
+  ],
+  "source_and_record_commit_are_distinct": true
+}

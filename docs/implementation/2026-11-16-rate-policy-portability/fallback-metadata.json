@@ -1,0 +1,63 @@
+{
+  "placement": {},
+  "compatibility_date": "2026-08-20",
+  "compatibility_flags": [],
+  "usage_model": "standard",
+  "tags": [],
+  "tail_consumers": [],
+  "logpush": false,
+  "observability": {
+    "enabled": true,
+    "head_sampling_rate": 0,
+    "redact_query_string": false,
+    "logs": {
+      "enabled": true,
+      "head_sampling_rate": 0,
+      "persist": true,
+      "invocation_logs": true
+    },
+    "traces": {
+      "enabled": false,
+      "persist": true,
+      "head_sampling_rate": 0
+    }
+  },
+  "annotations": {
+    "workers/message": "Allow accepted V4 Web origin CORS; preserve JWT and private origin"
+  },
+  "bindings": [
+    {
+      "name": "MAX_REQUEST_BYTES",
+      "text": "16777216",
+      "type": "plain_text"
+    },
+    {
+      "name": "RATE_LIMITER",
+      "namespace_id": "1001",
+      "simple": {
+        "limit": 120,
+        "period": 60
+      },
+      "type": "ratelimit"
+    },
+    {
+      "name": "WORKOS_AUDIENCE",
+      "text": "client_01M0F65BD7G48KBFXZ2HT2NQFM",
+      "type": "plain_text"
+    },
+    {
+      "name": "WORKOS_ISSUER",
+      "text": "https://daring-haven-18-staging.authkit.app",
+      "type": "plain_text"
+    },
+    {
+      "name": "WORKOS_JWKS_URL",
+      "text": "https://daring-haven-18-staging.authkit.app/oauth2/jwks",
+      "type": "plain_text"
+    }
+  ],
+  "main_module": "index.js",
+  "keep_bindings": [
+    "secret_text"
+  ]
+}

@@ -41,3 +41,26 @@ No API/Modal deploy, GPU call, Job, DB write, OAuth change, route/DNS write or l
 Actual browser header visibility and existing Web consumer application remain post-publication work.
 Ordinary warm latency percentiles and throughput are unmeasured; the current work removes no cold-start
 allowance and makes no general response-time guarantee.
+
+## Recovery candidate clarified after local source commit
+
+Root chose code-only recovery: restore the known CDFD executable but retain the already authorized
+120/60 binding. This avoids a learned120 browser ledger conflicting with an old30 server limit.
+The old executable does not notify rate settings; automatic consumer following remains incomplete
+during recovery and is not reported as task completion. Fresh sessions remain conservative at30.
+If new evidence points to120 causing overload, return that decision to root instead of silently
+changing it. No UI reset, logout, notification shim, permission or extra write allowance is added.
+The original854e/30 baseline files remain unchanged.
+
+## Actual publication and browser verification
+
+Primary upload succeeded at14:34JST once, with no fallback. CFversion
+`bca05449-88ac-4c73-ab80-8afb2bd90578` is100%; actual module equals candidate F4E9
+and settings equal the120/60 projection while all other settings and secret bindings are retained.
+`primary-before/after/result.json` and the frozen parent copies record the actual boundary.
+The existing Web browser performed one authenticated healthGET plus its OPTIONS preflight,
+received200 and could read120/60. Its real headers were applied to the unchanged coordinator,
+confirming783ms normal sustained starts and retained history. Web/Modal deployment0; newJob/GPU/DB/auth
+writes0. The single9.376-second sample is not a warm performance measurement.
+Independent source/packet/actual audits reported mandatoryfindings0. Publication is verified
+for the four requested outcomes; remaining work is selected record preservation and remoteSHA readback.

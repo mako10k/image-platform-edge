@@ -1,0 +1,25 @@
+{
+  "started_at": "2026-11-16T05:34:12.957435+00:00",
+  "mode": "primary",
+  "script_upload_attempts": 1,
+  "source_sha256": "f4e9c3eedc99b1523294929c6ea4a67fa9fb2949ffca6497759093d9713e7576",
+  "state": "cloudflare_verified_browser_pending",
+  "http_status": 200,
+  "success": true,
+  "api_result": {
+    "id": "image-platform-oauth-edge-staging",
+    "deployment_id": "bca0544988ac4c73ab808afb2bd90578",
+    "startup_time_ms": 2
+  },
+  "code_verified": true,
+  "settings_verified": true,
+  "versions": [
+    {
+      "version_id": "bca05449-88ac-4c73-ab80-8afb2bd90578",
+      "percentage": 100
+    }
+  ],
+  "active_version_verified": true,
+  "verified": true,
+  "finished_at": "2026-11-16T05:34:14.658662+00:00"
+}

@@ -1,0 +1,35 @@
+problem P1:
+  |
+    Verify the four conditionally authorized portability outcomes after actual publication.
+evidence E1:
+  |
+    Sourcee53703a contains the provider-neutral policy/contract, real Cloudflare
+    admission adapter and assembled notification snapshot. New95tests/typecheck/
+    ordinary dryrun and independent source review passed. Old unrelated WIP is retained.
+evidence E2:
+  |
+    Parent checker returnedreadytrue before firstwrite. Fresh sourceCDFD/settings30
+    matched the frozen baseline. One scriptPUT succeeded and actual reads show
+    versionbca05449 at100percent, codeF4E9 and rate120/60namespace1001, other settings
+    and secret bindings unchanged. Fallbackuploads0; Web/Modaldeployments0.
+evidence E3:
+  |
+    Existing Web browser made onehealthGET plusOPTIONS, status200, and read120/60
+    through real CORS exposure. The actual header pair applied to the existing
+    coordinator produced783ms normal sustained starts while retaining history.
+    The single9.376second response is not a warm latency or throughput benchmark.
+evidence E4:
+  |
+    Independent source, execution and browser/consumer audits reported no mandatory
+    findings. No newGPUcall, Job, databasewrite, authchange, resetUI or extra quota
+    was introduced. Code-only recovery would retain120 and lacks notification;
+    that recovery was not used and would not constitute full outcome completion.
+decision D1 based_on P1,E1,E2,E3,E4:
+  |
+    The four scoped outcomes are verified. Preserve the actual evidence and push
+    selected changes on the existing branch, then read back the remoteSHA.
+    Distinguish deployed sourcee537 from the following publication-record commit.
+pending U1:
+  |
+    General latency percentiles, multi-actor capacity and another provider backend
+    remain unmeasured or unimplemented. Remote preservation is still pending.
