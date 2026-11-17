@@ -5,7 +5,7 @@ project IMAGE_PLATFORM_EDGE:
   as_of 2026-08-21
   duration_unit point
   velocity 1p/1d
-  finish NON_GPU_CI_READY
+  finish PRIVATE_UPSTREAM_LOCAL_READY
   goal_owner user
   goal_delegates [codex]
   dag_owner user
@@ -82,6 +82,16 @@ task T_NON_GPU_CI EDGE_SCOPE_PARITY_READY -> NON_GPU_CI_READY:
   tags [implementation, ci, reproducibility]
   source "plans/image-platform-portfolio.pert#T_NON_GPU_CI"
 
+task T_PRIVATE_UPSTREAM_TRANSPORT NON_GPU_CI_READY -> PRIVATE_UPSTREAM_LOCAL_READY:
+  title "Generalize private upstream transport for API VPS cutover"
+  description "Owner2026-11-17原文「では、まず公開APIのVPS切替を進めてください。既存ジョブの継続と切り戻しの確認まで含め、サブスレッドで実装・公開・検証し、監査もお願いします。」親image/plans/image-platform-portfolio.pert#T_API_HOST_PUBLIC_CUTOVERのEdge実装部分。Issuehttps://github.com/mako10k/image-platform-edge/issues/1。既存JWT/CORS/120rate/ID/body/path/error/timeoutとdefaultModalを保つupstreamport/configの共通化、既存Modalproxy相当の内部origin認証置換。新scope/allowlist/hold0。配布/secret/CF/VPS/Job操作はdesignsoleoperator、担当はlocalcode/tests/docs。1pは親8p/全体6〜10hの内数、工数重複加算0、velocity変更0。実装検証暫定1.5〜2.5h＋Jobpacket0.5〜1h低確度。旧done成果/acceptance/historyは保存しprojectfinish参照だけ新増分へ前進。既存videoCORS3WIP/linkedbcf44保持。preflightと95testsはformalstart前に実施済、実工数は推定記録しない。"
+  duration 1p
+  status active
+  requires:
+    CODEX 1
+  owner "codex"
+  source "image-platform:T_API_HOST_PUBLIC_CUTOVER;github:issue1"
+
 plan_seal T_NON_GPU_CI:
   accepted_contract sha256:ea495f7484f0eb23dca75a9aa2e65f172a6d54ae892278e4737663ddabff6bcb
   accepted_basis sha256:10f3b8dc7e3a18d11618d30cfcecc226e7254ccf99e09e438574cea006d88c59
@@ -153,3 +163,14 @@ work_event EV_NON_GPU_CI_FINISH_OWNER_ACCEPTED_20260825T151922:
   occurred_at 2026-08-25T15:19:22+09:00
   active_time 1621/3600h
   effort 1621/3600ph
+
+milestone PRIVATE_UPSTREAM_LOCAL_READY:
+  title "Private upstream transport locally verified"
+  description "Local module and conformance evidence only; parent owns publication and operational acceptance."
+
+work_event WE-7534ea213d65b1df9e810599298c61942ed6347aaa669a8432cd259256fdf540:
+  model 1
+  task T_PRIVATE_UPSTREAM_TRANSPORT
+  kind start
+  occurred_at 2026-11-17T13:46:36+09:00
+  planned_value 1p

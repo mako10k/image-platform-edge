@@ -1,0 +1,59 @@
+
+> image-platform-edge@0.0.0 ci
+> npm run check && npm run build
+
+
+> image-platform-edge@0.0.0 precheck
+> node scripts/project-rate-policy.mjs
+
+
+> image-platform-edge@0.0.0 check
+> npm run typecheck && npm test
+
+
+> image-platform-edge@0.0.0 typecheck
+> tsc --noEmit
+
+
+> image-platform-edge@0.0.0 test
+> vitest run
+
+
+ RUN  v3.2.7 /home/katsumata-m/image-platform-edge
+
+ ✓ test/rate-policy.test.ts (9 tests) 75ms
+ ✓ test/upstream-transport.test.ts (14 tests) 252ms
+ ✓ test/public-rate-gateway.test.ts (9 tests) 83ms
+ ✓ test/index.test.ts (74 tests) 670ms
+ ✓ test/rate-projection.test.ts (3 tests) 8122ms
+   ✓ Cloudflare deployment projection > assembles changed policy without modifying unrelated provider settings  1411ms
+   ✓ Cloudflare deployment projection > keeps an unassembled edit out of raw snapshots without refusing the build  1237ms
+   ✓ Cloudflare deployment projection > uses matching settings through raw Wrangler and then the unchanged npm build entrypoint  5472ms
+
+ Test Files  5 passed (5)
+      Tests  109 passed (109)
+   Start at  13:51:09
+   Duration  9.22s (transform 617ms, setup 0ms, collect 1.54s, tests 9.20s, environment 2ms, prepare 1.10s)
+
+
+> image-platform-edge@0.0.0 prebuild
+> node scripts/project-rate-policy.mjs
+
+
+> image-platform-edge@0.0.0 build
+> wrangler deploy --dry-run --outdir dist
+
+
+ ⛅️ wrangler 4.124.0 (update available 4.163.0)
+───────────────────────────────────────────────
+[custom build] Running: node scripts/project-rate-policy.mjs --snapshot
+Total Upload: 53.28 KiB / gzip: 13.65 KiB
+Your Worker has access to the following bindings:
+Binding                                                                 Resource                  
+env.RATE_LIMITER (120 requests/60s)                                     Rate Limit                
+env.MAX_REQUEST_BYTES ("16777216")                                      Environment Variable      
+env.WORKOS_ISSUER ("https://daring-haven-18-staging.authk...")          Environment Variable      
+env.WORKOS_AUDIENCE ("client_01M0F65BD7G48KBFXZ2HT2NQFM")               Environment Variable      
+env.WORKOS_JWKS_URL ("https://daring-haven-18-staging.authk...")        Environment Variable      
+
+--dry-run: exiting now.

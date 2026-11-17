@@ -1,0 +1,14 @@
+
+ ⛅️ wrangler 4.124.0 (update available 4.163.0)
+───────────────────────────────────────────────
+[custom build] Running: node scripts/project-rate-policy.mjs --snapshot
+Total Upload: 53.28 KiB / gzip: 13.65 KiB
+Your Worker has access to the following bindings:
+Binding                                                                 Resource                  
+env.RATE_LIMITER (120 requests/60s)                                     Rate Limit                
+env.MAX_REQUEST_BYTES ("16777216")                                      Environment Variable      
+env.WORKOS_ISSUER ("https://daring-haven-18-staging.authk...")          Environment Variable      
+env.WORKOS_AUDIENCE ("client_01M0F65BD7G48KBFXZ2HT2NQFM")               Environment Variable      
+env.WORKOS_JWKS_URL ("https://daring-haven-18-staging.authk...")        Environment Variable      
+
+--dry-run: exiting now.

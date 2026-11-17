@@ -1,0 +1,1800 @@
+{
+  "inputs": {
+    "node_modules/jose/dist/webapi/lib/buffer_utils.js": {
+      "bytes": 1417,
+      "imports": [
+        {
+          "path": "<runtime>",
+          "kind": "import-statement",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/jose/dist/webapi/lib/crypto_key.js": {
+      "bytes": 1251,
+      "imports": [
+        {
+          "path": "<runtime>",
+          "kind": "import-statement",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/jose/dist/webapi/lib/invalid_key_input.js": {
+      "bytes": 939,
+      "imports": [
+        {
+          "path": "<runtime>",
+          "kind": "import-statement",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/jose/dist/webapi/util/errors.js": {
+      "bytes": 3311,
+      "imports": [
+        {
+          "path": "<runtime>",
+          "kind": "import-statement",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/jose/dist/webapi/lib/is_key_like.js": {
+      "bytes": 493,
+      "imports": [
+        {
+          "path": "<runtime>",
+          "kind": "import-statement",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/jose/dist/webapi/lib/content_encryption.js": {
+      "bytes": 5401,
+      "imports": [
+        {
+          "path": "node_modules/jose/dist/webapi/lib/buffer_utils.js",
+          "kind": "import-statement",
+          "original": "./buffer_utils.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/crypto_key.js",
+          "kind": "import-statement",
+          "original": "./crypto_key.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/invalid_key_input.js",
+          "kind": "import-statement",
+          "original": "./invalid_key_input.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/util/errors.js",
+          "kind": "import-statement",
+          "original": "../util/errors.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/is_key_like.js",
+          "kind": "import-statement",
+          "original": "./is_key_like.js"
+        },
+        {
+          "path": "<runtime>",
+          "kind": "import-statement",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/jose/dist/webapi/lib/base64.js": {
+      "bytes": 673,
+      "imports": [
+        {
+          "path": "<runtime>",
+          "kind": "import-statement",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/jose/dist/webapi/util/base64url.js": {
+      "bytes": 1297,
+      "imports": [
+        {
+          "path": "node_modules/jose/dist/webapi/lib/buffer_utils.js",
+          "kind": "import-statement",
+          "original": "../lib/buffer_utils.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/base64.js",
+          "kind": "import-statement",
+          "original": "../lib/base64.js"
+        },
+        {
+          "path": "<runtime>",
+          "kind": "import-statement",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/jose/dist/webapi/lib/type_checks.js": {
+      "bytes": 1252,
+      "imports": [
+        {
+          "path": "<runtime>",
+          "kind": "import-statement",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/jose/dist/webapi/lib/helpers.js": {
+      "bytes": 1212,
+      "imports": [
+        {
+          "path": "node_modules/jose/dist/webapi/util/base64url.js",
+          "kind": "import-statement",
+          "original": "../util/base64url.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/buffer_utils.js",
+          "kind": "import-statement",
+          "original": "./buffer_utils.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/type_checks.js",
+          "kind": "import-statement",
+          "original": "./type_checks.js"
+        },
+        {
+          "path": "<runtime>",
+          "kind": "import-statement",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/jose/dist/webapi/lib/jwk_to_key.js": {
+      "bytes": 818,
+      "imports": [
+        {
+          "path": "node_modules/jose/dist/webapi/util/errors.js",
+          "kind": "import-statement",
+          "original": "../util/errors.js"
+        },
+        {
+          "path": "<runtime>",
+          "kind": "import-statement",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/jose/dist/webapi/lib/key.js": {
+      "bytes": 5303,
+      "imports": [
+        {
+          "path": "node_modules/jose/dist/webapi/lib/invalid_key_input.js",
+          "kind": "import-statement",
+          "original": "./invalid_key_input.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/is_key_like.js",
+          "kind": "import-statement",
+          "original": "./is_key_like.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/type_checks.js",
+          "kind": "import-statement",
+          "original": "./type_checks.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/util/base64url.js",
+          "kind": "import-statement",
+          "original": "../util/base64url.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/jwk_to_key.js",
+          "kind": "import-statement",
+          "original": "./jwk_to_key.js"
+        },
+        {
+          "path": "<runtime>",
+          "kind": "import-statement",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/jose/dist/webapi/lib/key_descriptor.js": {
+      "bytes": 172,
+      "imports": [
+        {
+          "path": "<runtime>",
+          "kind": "import-statement",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/jose/dist/webapi/lib/jwe_algorithms.js": {
+      "bytes": 3192,
+      "imports": [
+        {
+          "path": "node_modules/jose/dist/webapi/util/errors.js",
+          "kind": "import-statement",
+          "original": "../util/errors.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/key_descriptor.js",
+          "kind": "import-statement",
+          "original": "./key_descriptor.js"
+        },
+        {
+          "path": "<runtime>",
+          "kind": "import-statement",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/jose/dist/webapi/lib/key_management.js": {
+      "bytes": 11601,
+      "imports": [
+        {
+          "path": "node_modules/jose/dist/webapi/util/base64url.js",
+          "kind": "import-statement",
+          "original": "../util/base64url.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/key.js",
+          "kind": "import-statement",
+          "original": "./key.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/jwk_to_key.js",
+          "kind": "import-statement",
+          "original": "./jwk_to_key.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/jwe_algorithms.js",
+          "kind": "import-statement",
+          "original": "./jwe_algorithms.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/util/errors.js",
+          "kind": "import-statement",
+          "original": "../util/errors.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/helpers.js",
+          "kind": "import-statement",
+          "original": "./helpers.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/content_encryption.js",
+          "kind": "import-statement",
+          "original": "./content_encryption.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/type_checks.js",
+          "kind": "import-statement",
+          "original": "./type_checks.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/crypto_key.js",
+          "kind": "import-statement",
+          "original": "./crypto_key.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/buffer_utils.js",
+          "kind": "import-statement",
+          "original": "./buffer_utils.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/is_key_like.js",
+          "kind": "import-statement",
+          "original": "./is_key_like.js"
+        },
+        {
+          "path": "<runtime>",
+          "kind": "import-statement",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/jose/dist/webapi/lib/options.js": {
+      "bytes": 2342,
+      "imports": [
+        {
+          "path": "node_modules/jose/dist/webapi/util/errors.js",
+          "kind": "import-statement",
+          "original": "../util/errors.js"
+        },
+        {
+          "path": "<runtime>",
+          "kind": "import-statement",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/jose/dist/webapi/lib/deflate.js": {
+      "bytes": 1525,
+      "imports": [
+        {
+          "path": "node_modules/jose/dist/webapi/util/errors.js",
+          "kind": "import-statement",
+          "original": "../util/errors.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/buffer_utils.js",
+          "kind": "import-statement",
+          "original": "./buffer_utils.js"
+        },
+        {
+          "path": "<runtime>",
+          "kind": "import-statement",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/jose/dist/webapi/lib/jwe_decrypt.js": {
+      "bytes": 8286,
+      "imports": [
+        {
+          "path": "node_modules/jose/dist/webapi/lib/content_encryption.js",
+          "kind": "import-statement",
+          "original": "./content_encryption.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/helpers.js",
+          "kind": "import-statement",
+          "original": "./helpers.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/util/errors.js",
+          "kind": "import-statement",
+          "original": "../util/errors.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/type_checks.js",
+          "kind": "import-statement",
+          "original": "./type_checks.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/key_management.js",
+          "kind": "import-statement",
+          "original": "./key_management.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/buffer_utils.js",
+          "kind": "import-statement",
+          "original": "./buffer_utils.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/options.js",
+          "kind": "import-statement",
+          "original": "./options.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/key.js",
+          "kind": "import-statement",
+          "original": "./key.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/jwe_algorithms.js",
+          "kind": "import-statement",
+          "original": "./jwe_algorithms.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/deflate.js",
+          "kind": "import-statement",
+          "original": "./deflate.js"
+        },
+        {
+          "path": "<runtime>",
+          "kind": "import-statement",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/jose/dist/webapi/jwe/compact/decrypt.js": {
+      "bytes": 404,
+      "imports": [
+        {
+          "path": "node_modules/jose/dist/webapi/lib/jwe_decrypt.js",
+          "kind": "import-statement",
+          "original": "../../lib/jwe_decrypt.js"
+        },
+        {
+          "path": "<runtime>",
+          "kind": "import-statement",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/jose/dist/webapi/jwe/flattened/decrypt.js": {
+      "bytes": 510,
+      "imports": [
+        {
+          "path": "node_modules/jose/dist/webapi/util/errors.js",
+          "kind": "import-statement",
+          "original": "../../util/errors.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/type_checks.js",
+          "kind": "import-statement",
+          "original": "../../lib/type_checks.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/jwe_decrypt.js",
+          "kind": "import-statement",
+          "original": "../../lib/jwe_decrypt.js"
+        },
+        {
+          "path": "<runtime>",
+          "kind": "import-statement",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/jose/dist/webapi/jwe/general/decrypt.js": {
+      "bytes": 1857,
+      "imports": [
+        {
+          "path": "node_modules/jose/dist/webapi/lib/jwe_decrypt.js",
+          "kind": "import-statement",
+          "original": "../../lib/jwe_decrypt.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/util/errors.js",
+          "kind": "import-statement",
+          "original": "../../util/errors.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/type_checks.js",
+          "kind": "import-statement",
+          "original": "../../lib/type_checks.js"
+        },
+        {
+          "path": "<runtime>",
+          "kind": "import-statement",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/jose/dist/webapi/lib/jwe_encrypt.js": {
+      "bytes": 4804,
+      "imports": [
+        {
+          "path": "node_modules/jose/dist/webapi/util/base64url.js",
+          "kind": "import-statement",
+          "original": "../util/base64url.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/content_encryption.js",
+          "kind": "import-statement",
+          "original": "./content_encryption.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/key_management.js",
+          "kind": "import-statement",
+          "original": "./key_management.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/util/errors.js",
+          "kind": "import-statement",
+          "original": "../util/errors.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/type_checks.js",
+          "kind": "import-statement",
+          "original": "./type_checks.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/buffer_utils.js",
+          "kind": "import-statement",
+          "original": "./buffer_utils.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/options.js",
+          "kind": "import-statement",
+          "original": "./options.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/key.js",
+          "kind": "import-statement",
+          "original": "./key.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/jwe_algorithms.js",
+          "kind": "import-statement",
+          "original": "./jwe_algorithms.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/deflate.js",
+          "kind": "import-statement",
+          "original": "./deflate.js"
+        },
+        {
+          "path": "<runtime>",
+          "kind": "import-statement",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/jose/dist/webapi/jwe/flattened/encrypt.js": {
+      "bytes": 2580,
+      "imports": [
+        {
+          "path": "node_modules/jose/dist/webapi/lib/helpers.js",
+          "kind": "import-statement",
+          "original": "../../lib/helpers.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/util/errors.js",
+          "kind": "import-statement",
+          "original": "../../util/errors.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/jwe_encrypt.js",
+          "kind": "import-statement",
+          "original": "../../lib/jwe_encrypt.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/options.js",
+          "kind": "import-statement",
+          "original": "../../lib/options.js"
+        },
+        {
+          "path": "<runtime>",
+          "kind": "import-statement",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/jose/dist/webapi/jwe/general/encrypt.js": {
+      "bytes": 6663,
+      "imports": [
+        {
+          "path": "node_modules/jose/dist/webapi/jwe/flattened/encrypt.js",
+          "kind": "import-statement",
+          "original": "../flattened/encrypt.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/helpers.js",
+          "kind": "import-statement",
+          "original": "../../lib/helpers.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/util/errors.js",
+          "kind": "import-statement",
+          "original": "../../util/errors.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/content_encryption.js",
+          "kind": "import-statement",
+          "original": "../../lib/content_encryption.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/key_management.js",
+          "kind": "import-statement",
+          "original": "../../lib/key_management.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/util/base64url.js",
+          "kind": "import-statement",
+          "original": "../../util/base64url.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/options.js",
+          "kind": "import-statement",
+          "original": "../../lib/options.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/jwe_encrypt.js",
+          "kind": "import-statement",
+          "original": "../../lib/jwe_encrypt.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/key.js",
+          "kind": "import-statement",
+          "original": "../../lib/key.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/jwe_algorithms.js",
+          "kind": "import-statement",
+          "original": "../../lib/jwe_algorithms.js"
+        },
+        {
+          "path": "<runtime>",
+          "kind": "import-statement",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/jose/dist/webapi/lib/signing.js": {
+      "bytes": 889,
+      "imports": [
+        {
+          "path": "node_modules/jose/dist/webapi/lib/crypto_key.js",
+          "kind": "import-statement",
+          "original": "./crypto_key.js"
+        },
+        {
+          "path": "<runtime>",
+          "kind": "import-statement",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/jose/dist/webapi/lib/jws_algorithms.js": {
+      "bytes": 1925,
+      "imports": [
+        {
+          "path": "node_modules/jose/dist/webapi/util/errors.js",
+          "kind": "import-statement",
+          "original": "../util/errors.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/key_descriptor.js",
+          "kind": "import-statement",
+          "original": "./key_descriptor.js"
+        },
+        {
+          "path": "<runtime>",
+          "kind": "import-statement",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/jose/dist/webapi/lib/jws_verify.js": {
+      "bytes": 4290,
+      "imports": [
+        {
+          "path": "node_modules/jose/dist/webapi/lib/signing.js",
+          "kind": "import-statement",
+          "original": "./signing.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/jws_algorithms.js",
+          "kind": "import-statement",
+          "original": "./jws_algorithms.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/util/errors.js",
+          "kind": "import-statement",
+          "original": "../util/errors.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/buffer_utils.js",
+          "kind": "import-statement",
+          "original": "./buffer_utils.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/helpers.js",
+          "kind": "import-statement",
+          "original": "./helpers.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/type_checks.js",
+          "kind": "import-statement",
+          "original": "./type_checks.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/options.js",
+          "kind": "import-statement",
+          "original": "./options.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/key.js",
+          "kind": "import-statement",
+          "original": "./key.js"
+        },
+        {
+          "path": "<runtime>",
+          "kind": "import-statement",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/jose/dist/webapi/jws/compact/verify.js": {
+      "bytes": 392,
+      "imports": [
+        {
+          "path": "node_modules/jose/dist/webapi/lib/jws_verify.js",
+          "kind": "import-statement",
+          "original": "../../lib/jws_verify.js"
+        },
+        {
+          "path": "<runtime>",
+          "kind": "import-statement",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/jose/dist/webapi/jws/flattened/verify.js": {
+      "bytes": 1122,
+      "imports": [
+        {
+          "path": "node_modules/jose/dist/webapi/util/errors.js",
+          "kind": "import-statement",
+          "original": "../../util/errors.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/type_checks.js",
+          "kind": "import-statement",
+          "original": "../../lib/type_checks.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/jws_verify.js",
+          "kind": "import-statement",
+          "original": "../../lib/jws_verify.js"
+        },
+        {
+          "path": "<runtime>",
+          "kind": "import-statement",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/jose/dist/webapi/jws/general/verify.js": {
+      "bytes": 1688,
+      "imports": [
+        {
+          "path": "node_modules/jose/dist/webapi/lib/jws_verify.js",
+          "kind": "import-statement",
+          "original": "../../lib/jws_verify.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/util/errors.js",
+          "kind": "import-statement",
+          "original": "../../util/errors.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/type_checks.js",
+          "kind": "import-statement",
+          "original": "../../lib/type_checks.js"
+        },
+        {
+          "path": "<runtime>",
+          "kind": "import-statement",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/jose/dist/webapi/lib/jwt_claims_set.js": {
+      "bytes": 6929,
+      "imports": [
+        {
+          "path": "node_modules/jose/dist/webapi/util/errors.js",
+          "kind": "import-statement",
+          "original": "../util/errors.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/buffer_utils.js",
+          "kind": "import-statement",
+          "original": "./buffer_utils.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/type_checks.js",
+          "kind": "import-statement",
+          "original": "./type_checks.js"
+        },
+        {
+          "path": "<runtime>",
+          "kind": "import-statement",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/jose/dist/webapi/jwt/verify.js": {
+      "bytes": 655,
+      "imports": [
+        {
+          "path": "node_modules/jose/dist/webapi/lib/jws_verify.js",
+          "kind": "import-statement",
+          "original": "../lib/jws_verify.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/jwt_claims_set.js",
+          "kind": "import-statement",
+          "original": "../lib/jwt_claims_set.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/util/errors.js",
+          "kind": "import-statement",
+          "original": "../util/errors.js"
+        },
+        {
+          "path": "<runtime>",
+          "kind": "import-statement",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/jose/dist/webapi/jwt/decrypt.js": {
+      "bytes": 1294,
+      "imports": [
+        {
+          "path": "node_modules/jose/dist/webapi/lib/jwe_decrypt.js",
+          "kind": "import-statement",
+          "original": "../lib/jwe_decrypt.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/jwt_claims_set.js",
+          "kind": "import-statement",
+          "original": "../lib/jwt_claims_set.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/util/errors.js",
+          "kind": "import-statement",
+          "original": "../util/errors.js"
+        },
+        {
+          "path": "<runtime>",
+          "kind": "import-statement",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/jose/dist/webapi/jwe/compact/encrypt.js": {
+      "bytes": 897,
+      "imports": [
+        {
+          "path": "node_modules/jose/dist/webapi/jwe/flattened/encrypt.js",
+          "kind": "import-statement",
+          "original": "../flattened/encrypt.js"
+        },
+        {
+          "path": "<runtime>",
+          "kind": "import-statement",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/jose/dist/webapi/lib/jws_sign.js": {
+      "bytes": 2849,
+      "imports": [
+        {
+          "path": "node_modules/jose/dist/webapi/util/base64url.js",
+          "kind": "import-statement",
+          "original": "../util/base64url.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/signing.js",
+          "kind": "import-statement",
+          "original": "./signing.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/jws_algorithms.js",
+          "kind": "import-statement",
+          "original": "./jws_algorithms.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/type_checks.js",
+          "kind": "import-statement",
+          "original": "./type_checks.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/util/errors.js",
+          "kind": "import-statement",
+          "original": "../util/errors.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/buffer_utils.js",
+          "kind": "import-statement",
+          "original": "./buffer_utils.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/options.js",
+          "kind": "import-statement",
+          "original": "./options.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/key.js",
+          "kind": "import-statement",
+          "original": "./key.js"
+        },
+        {
+          "path": "<runtime>",
+          "kind": "import-statement",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/jose/dist/webapi/jws/flattened/sign.js": {
+      "bytes": 1049,
+      "imports": [
+        {
+          "path": "node_modules/jose/dist/webapi/lib/jws_sign.js",
+          "kind": "import-statement",
+          "original": "../../lib/jws_sign.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/helpers.js",
+          "kind": "import-statement",
+          "original": "../../lib/helpers.js"
+        },
+        {
+          "path": "<runtime>",
+          "kind": "import-statement",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/jose/dist/webapi/jws/compact/sign.js": {
+      "bytes": 770,
+      "imports": [
+        {
+          "path": "node_modules/jose/dist/webapi/jws/flattened/sign.js",
+          "kind": "import-statement",
+          "original": "../flattened/sign.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/jws_sign.js",
+          "kind": "import-statement",
+          "original": "../../lib/jws_sign.js"
+        },
+        {
+          "path": "<runtime>",
+          "kind": "import-statement",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/jose/dist/webapi/jws/general/sign.js": {
+      "bytes": 2354,
+      "imports": [
+        {
+          "path": "node_modules/jose/dist/webapi/lib/jws_sign.js",
+          "kind": "import-statement",
+          "original": "../../lib/jws_sign.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/util/errors.js",
+          "kind": "import-statement",
+          "original": "../../util/errors.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/helpers.js",
+          "kind": "import-statement",
+          "original": "../../lib/helpers.js"
+        },
+        {
+          "path": "<runtime>",
+          "kind": "import-statement",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/jose/dist/webapi/jwt/sign.js": {
+      "bytes": 1398,
+      "imports": [
+        {
+          "path": "node_modules/jose/dist/webapi/jws/compact/sign.js",
+          "kind": "import-statement",
+          "original": "../jws/compact/sign.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/jws_sign.js",
+          "kind": "import-statement",
+          "original": "../lib/jws_sign.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/util/errors.js",
+          "kind": "import-statement",
+          "original": "../util/errors.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/jwt_claims_set.js",
+          "kind": "import-statement",
+          "original": "../lib/jwt_claims_set.js"
+        },
+        {
+          "path": "<runtime>",
+          "kind": "import-statement",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/jose/dist/webapi/jwt/encrypt.js": {
+      "bytes": 3087,
+      "imports": [
+        {
+          "path": "node_modules/jose/dist/webapi/jwe/compact/encrypt.js",
+          "kind": "import-statement",
+          "original": "../jwe/compact/encrypt.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/jwt_claims_set.js",
+          "kind": "import-statement",
+          "original": "../lib/jwt_claims_set.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/helpers.js",
+          "kind": "import-statement",
+          "original": "../lib/helpers.js"
+        },
+        {
+          "path": "<runtime>",
+          "kind": "import-statement",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/jose/dist/webapi/lib/key_algorithm.js": {
+      "bytes": 488,
+      "imports": [
+        {
+          "path": "node_modules/jose/dist/webapi/util/errors.js",
+          "kind": "import-statement",
+          "original": "../util/errors.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/jws_algorithms.js",
+          "kind": "import-statement",
+          "original": "./jws_algorithms.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/jwe_algorithms.js",
+          "kind": "import-statement",
+          "original": "./jwe_algorithms.js"
+        },
+        {
+          "path": "<runtime>",
+          "kind": "import-statement",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/jose/dist/webapi/lib/asn1.js": {
+      "bytes": 6344,
+      "imports": [
+        {
+          "path": "node_modules/jose/dist/webapi/lib/invalid_key_input.js",
+          "kind": "import-statement",
+          "original": "./invalid_key_input.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/base64.js",
+          "kind": "import-statement",
+          "original": "../lib/base64.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/util/errors.js",
+          "kind": "import-statement",
+          "original": "../util/errors.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/key_algorithm.js",
+          "kind": "import-statement",
+          "original": "./key_algorithm.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/is_key_like.js",
+          "kind": "import-statement",
+          "original": "./is_key_like.js"
+        },
+        {
+          "path": "<runtime>",
+          "kind": "import-statement",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/jose/dist/webapi/key/export.js": {
+      "bytes": 1386,
+      "imports": [
+        {
+          "path": "node_modules/jose/dist/webapi/lib/asn1.js",
+          "kind": "import-statement",
+          "original": "../lib/asn1.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/invalid_key_input.js",
+          "kind": "import-statement",
+          "original": "../lib/invalid_key_input.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/util/base64url.js",
+          "kind": "import-statement",
+          "original": "../util/base64url.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/is_key_like.js",
+          "kind": "import-statement",
+          "original": "../lib/is_key_like.js"
+        },
+        {
+          "path": "<runtime>",
+          "kind": "import-statement",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/jose/dist/webapi/jwk/thumbprint.js": {
+      "bytes": 2799,
+      "imports": [
+        {
+          "path": "node_modules/jose/dist/webapi/lib/helpers.js",
+          "kind": "import-statement",
+          "original": "../lib/helpers.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/util/base64url.js",
+          "kind": "import-statement",
+          "original": "../util/base64url.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/util/errors.js",
+          "kind": "import-statement",
+          "original": "../util/errors.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/buffer_utils.js",
+          "kind": "import-statement",
+          "original": "../lib/buffer_utils.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/is_key_like.js",
+          "kind": "import-statement",
+          "original": "../lib/is_key_like.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/type_checks.js",
+          "kind": "import-statement",
+          "original": "../lib/type_checks.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/key/export.js",
+          "kind": "import-statement",
+          "original": "../key/export.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/invalid_key_input.js",
+          "kind": "import-statement",
+          "original": "../lib/invalid_key_input.js"
+        },
+        {
+          "path": "<runtime>",
+          "kind": "import-statement",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/jose/dist/webapi/jwk/embedded.js": {
+      "bytes": 756,
+      "imports": [
+        {
+          "path": "node_modules/jose/dist/webapi/lib/jwk_to_key.js",
+          "kind": "import-statement",
+          "original": "../lib/jwk_to_key.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/jws_algorithms.js",
+          "kind": "import-statement",
+          "original": "../lib/jws_algorithms.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/type_checks.js",
+          "kind": "import-statement",
+          "original": "../lib/type_checks.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/util/errors.js",
+          "kind": "import-statement",
+          "original": "../util/errors.js"
+        },
+        {
+          "path": "<runtime>",
+          "kind": "import-statement",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/jose/dist/webapi/jwks/local.js": {
+      "bytes": 3018,
+      "imports": [
+        {
+          "path": "node_modules/jose/dist/webapi/lib/jwk_to_key.js",
+          "kind": "import-statement",
+          "original": "../lib/jwk_to_key.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/jws_algorithms.js",
+          "kind": "import-statement",
+          "original": "../lib/jws_algorithms.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/util/errors.js",
+          "kind": "import-statement",
+          "original": "../util/errors.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/type_checks.js",
+          "kind": "import-statement",
+          "original": "../lib/type_checks.js"
+        },
+        {
+          "path": "<runtime>",
+          "kind": "import-statement",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/jose/dist/webapi/jwks/remote.js": {
+      "bytes": 5654,
+      "imports": [
+        {
+          "path": "node_modules/jose/dist/webapi/util/errors.js",
+          "kind": "import-statement",
+          "original": "../util/errors.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/jwks/local.js",
+          "kind": "import-statement",
+          "original": "./local.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/type_checks.js",
+          "kind": "import-statement",
+          "original": "../lib/type_checks.js"
+        },
+        {
+          "path": "<runtime>",
+          "kind": "import-statement",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/jose/dist/webapi/jwt/unsecured.js": {
+      "bytes": 1995,
+      "imports": [
+        {
+          "path": "node_modules/jose/dist/webapi/util/base64url.js",
+          "kind": "import-statement",
+          "original": "../util/base64url.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/buffer_utils.js",
+          "kind": "import-statement",
+          "original": "../lib/buffer_utils.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/helpers.js",
+          "kind": "import-statement",
+          "original": "../lib/helpers.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/util/errors.js",
+          "kind": "import-statement",
+          "original": "../util/errors.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/jwt_claims_set.js",
+          "kind": "import-statement",
+          "original": "../lib/jwt_claims_set.js"
+        },
+        {
+          "path": "<runtime>",
+          "kind": "import-statement",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/jose/dist/webapi/key/import.js": {
+      "bytes": 2426,
+      "imports": [
+        {
+          "path": "node_modules/jose/dist/webapi/util/base64url.js",
+          "kind": "import-statement",
+          "original": "../util/base64url.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/asn1.js",
+          "kind": "import-statement",
+          "original": "../lib/asn1.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/jwk_to_key.js",
+          "kind": "import-statement",
+          "original": "../lib/jwk_to_key.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/key_algorithm.js",
+          "kind": "import-statement",
+          "original": "../lib/key_algorithm.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/util/errors.js",
+          "kind": "import-statement",
+          "original": "../util/errors.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/type_checks.js",
+          "kind": "import-statement",
+          "original": "../lib/type_checks.js"
+        },
+        {
+          "path": "<runtime>",
+          "kind": "import-statement",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/jose/dist/webapi/util/decode_protected_header.js": {
+      "bytes": 814,
+      "imports": [
+        {
+          "path": "node_modules/jose/dist/webapi/lib/helpers.js",
+          "kind": "import-statement",
+          "original": "../lib/helpers.js"
+        },
+        {
+          "path": "<runtime>",
+          "kind": "import-statement",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/jose/dist/webapi/util/decode_jwt.js": {
+      "bytes": 1114,
+      "imports": [
+        {
+          "path": "node_modules/jose/dist/webapi/util/base64url.js",
+          "kind": "import-statement",
+          "original": "./base64url.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/buffer_utils.js",
+          "kind": "import-statement",
+          "original": "../lib/buffer_utils.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/type_checks.js",
+          "kind": "import-statement",
+          "original": "../lib/type_checks.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/util/errors.js",
+          "kind": "import-statement",
+          "original": "./errors.js"
+        },
+        {
+          "path": "<runtime>",
+          "kind": "import-statement",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/jose/dist/webapi/key/generate_key_pair.js": {
+      "bytes": 1910,
+      "imports": [
+        {
+          "path": "node_modules/jose/dist/webapi/util/errors.js",
+          "kind": "import-statement",
+          "original": "../util/errors.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/lib/key_algorithm.js",
+          "kind": "import-statement",
+          "original": "../lib/key_algorithm.js"
+        },
+        {
+          "path": "<runtime>",
+          "kind": "import-statement",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/jose/dist/webapi/key/generate_secret.js": {
+      "bytes": 1382,
+      "imports": [
+        {
+          "path": "node_modules/jose/dist/webapi/lib/key_algorithm.js",
+          "kind": "import-statement",
+          "original": "../lib/key_algorithm.js"
+        },
+        {
+          "path": "<runtime>",
+          "kind": "import-statement",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/jose/dist/webapi/index.js": {
+      "bytes": 1779,
+      "imports": [
+        {
+          "path": "node_modules/jose/dist/webapi/jwe/compact/decrypt.js",
+          "kind": "import-statement",
+          "original": "./jwe/compact/decrypt.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/jwe/flattened/decrypt.js",
+          "kind": "import-statement",
+          "original": "./jwe/flattened/decrypt.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/jwe/general/decrypt.js",
+          "kind": "import-statement",
+          "original": "./jwe/general/decrypt.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/jwe/general/encrypt.js",
+          "kind": "import-statement",
+          "original": "./jwe/general/encrypt.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/jws/compact/verify.js",
+          "kind": "import-statement",
+          "original": "./jws/compact/verify.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/jws/flattened/verify.js",
+          "kind": "import-statement",
+          "original": "./jws/flattened/verify.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/jws/general/verify.js",
+          "kind": "import-statement",
+          "original": "./jws/general/verify.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/jwt/verify.js",
+          "kind": "import-statement",
+          "original": "./jwt/verify.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/jwt/decrypt.js",
+          "kind": "import-statement",
+          "original": "./jwt/decrypt.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/jwe/compact/encrypt.js",
+          "kind": "import-statement",
+          "original": "./jwe/compact/encrypt.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/jwe/flattened/encrypt.js",
+          "kind": "import-statement",
+          "original": "./jwe/flattened/encrypt.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/jws/compact/sign.js",
+          "kind": "import-statement",
+          "original": "./jws/compact/sign.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/jws/flattened/sign.js",
+          "kind": "import-statement",
+          "original": "./jws/flattened/sign.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/jws/general/sign.js",
+          "kind": "import-statement",
+          "original": "./jws/general/sign.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/jwt/sign.js",
+          "kind": "import-statement",
+          "original": "./jwt/sign.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/jwt/encrypt.js",
+          "kind": "import-statement",
+          "original": "./jwt/encrypt.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/jwk/thumbprint.js",
+          "kind": "import-statement",
+          "original": "./jwk/thumbprint.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/jwk/embedded.js",
+          "kind": "import-statement",
+          "original": "./jwk/embedded.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/jwks/local.js",
+          "kind": "import-statement",
+          "original": "./jwks/local.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/jwks/remote.js",
+          "kind": "import-statement",
+          "original": "./jwks/remote.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/jwt/unsecured.js",
+          "kind": "import-statement",
+          "original": "./jwt/unsecured.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/key/export.js",
+          "kind": "import-statement",
+          "original": "./key/export.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/key/import.js",
+          "kind": "import-statement",
+          "original": "./key/import.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/util/decode_protected_header.js",
+          "kind": "import-statement",
+          "original": "./util/decode_protected_header.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/util/decode_jwt.js",
+          "kind": "import-statement",
+          "original": "./util/decode_jwt.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/util/errors.js",
+          "kind": "import-statement",
+          "original": "./util/errors.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/key/generate_key_pair.js",
+          "kind": "import-statement",
+          "original": "./key/generate_key_pair.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/key/generate_secret.js",
+          "kind": "import-statement",
+          "original": "./key/generate_secret.js"
+        },
+        {
+          "path": "node_modules/jose/dist/webapi/util/base64url.js",
+          "kind": "import-statement",
+          "original": "./util/base64url.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "src/rate-policy.ts": {
+      "bytes": 1412,
+      "imports": [
+        {
+          "path": "<runtime>",
+          "kind": "import-statement",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    },
+    "src/cors.ts": {
+      "bytes": 2503,
+      "imports": [
+        {
+          "path": "src/rate-policy.ts",
+          "kind": "import-statement",
+          "original": "./rate-policy.js"
+        },
+        {
+          "path": "<runtime>",
+          "kind": "import-statement",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    },
+    "src/cloudflare-rate-settings.generated.ts": {
+      "bytes": 281,
+      "imports": [],
+      "format": "esm"
+    },
+    "src/cloudflare-rate-limit.ts": {
+      "bytes": 529,
+      "imports": [
+        {
+          "path": "src/cloudflare-rate-settings.generated.ts",
+          "kind": "import-statement",
+          "original": "./cloudflare-rate-settings.generated.js"
+        },
+        {
+          "path": "<runtime>",
+          "kind": "import-statement",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    },
+    "src/upstream-transport.ts": {
+      "bytes": 4818,
+      "imports": [
+        {
+          "path": "<runtime>",
+          "kind": "import-statement",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    },
+    "src/index.ts": {
+      "bytes": 10311,
+      "imports": [
+        {
+          "path": "node_modules/jose/dist/webapi/index.js",
+          "kind": "import-statement",
+          "original": "jose"
+        },
+        {
+          "path": "src/cors.ts",
+          "kind": "import-statement",
+          "original": "./cors.js"
+        },
+        {
+          "path": "src/cloudflare-rate-limit.ts",
+          "kind": "import-statement",
+          "original": "./cloudflare-rate-limit.js"
+        },
+        {
+          "path": "src/rate-policy.ts",
+          "kind": "import-statement",
+          "original": "./rate-policy.js"
+        },
+        {
+          "path": "src/upstream-transport.ts",
+          "kind": "import-statement",
+          "original": "./upstream-transport.js"
+        },
+        {
+          "path": "<runtime>",
+          "kind": "import-statement",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    }
+  },
+  "outputs": {
+    "docs/implementation/2026-11-17-upstream-transport/candidate/index.js.map": {
+      "imports": [],
+      "exports": [],
+      "inputs": {},
+      "bytes": 103665
+    },
+    "docs/implementation/2026-11-17-upstream-transport/candidate/index.js": {
+      "imports": [],
+      "exports": [
+        "createGateway",
+        "createGatewayWithRateAdmission",
+        "default",
+        "verifyWorkOsToken"
+      ],
+      "entryPoint": "src/index.ts",
+      "inputs": {
+        "node_modules/jose/dist/webapi/lib/buffer_utils.js": {
+          "bytesInOutput": 754
+        },
+        "node_modules/jose/dist/webapi/lib/crypto_key.js": {
+          "bytesInOutput": 1333
+        },
+        "node_modules/jose/dist/webapi/lib/invalid_key_input.js": {
+          "bytesInOutput": 825
+        },
+        "node_modules/jose/dist/webapi/util/errors.js": {
+          "bytesInOutput": 3335
+        },
+        "node_modules/jose/dist/webapi/lib/is_key_like.js": {
+          "bytesInOutput": 425
+        },
+        "node_modules/jose/dist/webapi/lib/base64.js": {
+          "bytesInOutput": 331
+        },
+        "node_modules/jose/dist/webapi/util/base64url.js": {
+          "bytesInOutput": 726
+        },
+        "node_modules/jose/dist/webapi/lib/type_checks.js": {
+          "bytesInOutput": 1323
+        },
+        "node_modules/jose/dist/webapi/lib/helpers.js": {
+          "bytesInOutput": 759
+        },
+        "node_modules/jose/dist/webapi/lib/jwk_to_key.js": {
+          "bytesInOutput": 750
+        },
+        "node_modules/jose/dist/webapi/lib/key.js": {
+          "bytesInOutput": 4715
+        },
+        "node_modules/jose/dist/webapi/lib/key_descriptor.js": {
+          "bytesInOutput": 177
+        },
+        "node_modules/jose/dist/webapi/lib/options.js": {
+          "bytesInOutput": 1831
+        },
+        "node_modules/jose/dist/webapi/lib/signing.js": {
+          "bytesInOutput": 595
+        },
+        "node_modules/jose/dist/webapi/lib/jws_algorithms.js": {
+          "bytesInOutput": 1800
+        },
+        "node_modules/jose/dist/webapi/lib/jws_verify.js": {
+          "bytesInOutput": 3202
+        },
+        "node_modules/jose/dist/webapi/lib/jwt_claims_set.js": {
+          "bytesInOutput": 5112
+        },
+        "node_modules/jose/dist/webapi/jwt/verify.js": {
+          "bytesInOutput": 477
+        },
+        "node_modules/jose/dist/webapi/index.js": {
+          "bytesInOutput": 0
+        },
+        "node_modules/jose/dist/webapi/jwks/local.js": {
+          "bytesInOutput": 2795
+        },
+        "node_modules/jose/dist/webapi/jwks/remote.js": {
+          "bytesInOutput": 5208
+        },
+        "src/rate-policy.ts": {
+          "bytesInOutput": 984
+        },
+        "src/cors.ts": {
+          "bytesInOutput": 2378
+        },
+        "src/cloudflare-rate-settings.generated.ts": {
+          "bytesInOutput": 105
+        },
+        "src/cloudflare-rate-limit.ts": {
+          "bytesInOutput": 204
+        },
+        "src/upstream-transport.ts": {
+          "bytesInOutput": 4138
+        },
+        "src/index.ts": {
+          "bytesInOutput": 8804
+        }
+      },
+      "bytes": 54554
+    }
+  }
+}

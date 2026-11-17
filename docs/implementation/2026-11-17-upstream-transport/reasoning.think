@@ -1,0 +1,14 @@
+problem P1:
+  "Move the public API origin to VPS while preserving consumer authentication and existing durable Jobs."
+evidence EV1:
+  "Owner authorized public VPS cutover, existing Job continuity and rollback; root assigned only local Edge implementation to this writer."
+evidence EV2:
+  "Generic transport absent selects unchanged Modal credentials. Both modes preserve original bearer, body/path/query, IDs and manual redirects; tests cover request and response credential stripping."
+evidence EV3:
+  "Existing 95 tests and 12 new tests passed with typecheck and Wrangler dry-run. Two further mode tests for authenticated health and scope/rate denial passed locally."
+evidence EV4:
+  "Existing Jobs retain Modal runners, Gateway, Neon and R2. New API deployment does not migrate their state. Dedicated durable CPU fixtures use native Jobs, not synchronous inline batches."
+decision D1 based_on P1, EV1, EV2, EV3:
+  "Hand the locally verified transport to the sole deployment operator; do not claim live success from fixtures or dry-run."
+decision D2 based_on P1, EV1, EV4:
+  "Accept a dedicated Job on old origin before switching, then compare the same ID and Artifact after VPS switch, rollback, restore and API restart. Keep GPU model execution outside this packet."

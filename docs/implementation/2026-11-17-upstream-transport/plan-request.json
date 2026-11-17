@@ -1,0 +1,39 @@
+{
+  "kind": "batch",
+  "mutations": [
+    {
+      "kind": "milestone.add",
+      "id": "PRIVATE_UPSTREAM_LOCAL_READY",
+      "milestone": {
+        "title": "Private upstream transport locally verified",
+        "description": "Local module and conformance evidence only; parent owns publication and operational acceptance."
+      }
+    },
+    {
+      "kind": "task.add",
+      "id": "T_PRIVATE_UPSTREAM_TRANSPORT",
+      "from": "NON_GPU_CI_READY",
+      "to": "PRIVATE_UPSTREAM_LOCAL_READY",
+      "task": {
+        "title": "Generalize private upstream transport for API VPS cutover",
+        "description": "Owner2026-11-17原文「では、まず公開APIのVPS切替を進めてください。既存ジョブの継続と切り戻しの確認まで含め、サブスレッドで実装・公開・検証し、監査もお願いします。」親image/plans/image-platform-portfolio.pert#T_API_HOST_PUBLIC_CUTOVERのEdge実装部分。Issuehttps://github.com/mako10k/image-platform-edge/issues/1。既存JWT/CORS/120rate/ID/body/path/error/timeoutとdefaultModalを保つupstreamport/configの共通化、既存Modalproxy相当の内部origin認証置換。新scope/allowlist/hold0。配布/secret/CF/VPS/Job操作はdesignsoleoperator、担当はlocalcode/tests/docs。1pは親8p/全体6〜10hの内数、工数重複加算0、velocity変更0。実装検証暫定1.5〜2.5h＋Jobpacket0.5〜1h低確度。旧done成果/acceptance/historyは保存しprojectfinish参照だけ新増分へ前進。既存videoCORS3WIP/linkedbcf44保持。preflightと95testsはformalstart前に実施済、実工数は推定記録しない。",
+        "duration": "1p",
+        "status": "planned",
+        "owner": "codex",
+        "requirements": [
+          {
+            "resourceId": "CODEX",
+            "units": 1
+          }
+        ],
+        "source": "image-platform:T_API_HOST_PUBLIC_CUTOVER;github:issue1"
+      }
+    },
+    {
+      "kind": "project.set",
+      "set": {
+        "finish": "PRIVATE_UPSTREAM_LOCAL_READY"
+      }
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "schema": "image-platform.edge-local-bundle.v1",
+  "created_at": "2026-11-17T05:26:44.503300+00:00",
+  "base_git_head": "858f489a74145ed9c0cf2fd906ee05af93836f01",
+  "bundle_path": "docs/implementation/2026-11-17-upstream-transport/candidate/index.js",
+  "bundle_sha256": "a4968e56215015da40c3e4dbc3ed92f51a30d234627ba0343cf4906e280a9817",
+  "local_ci": {
+    "path": "docs/implementation/2026-11-17-upstream-transport/local-ci.log",
+    "exit_code": 0,
+    "tests_passed": 109,
+    "public_deploy": false
+  },
+  "build": {
+    "log_path": "docs/implementation/2026-11-17-upstream-transport/candidate-build.log",
+    "exit_code": 0,
+    "dry_run": true,
+    "metafile_path": "docs/implementation/2026-11-17-upstream-transport/candidate/bundle-meta.json"
+  },
+  "source_paths": [
+    "src/rate-policy.ts",
+    "src/cors.ts",
+    "src/cloudflare-rate-settings.generated.ts",
+    "src/cloudflare-rate-limit.ts",
+    "src/upstream-transport.ts",
+    "src/index.ts"
+  ],
+  "dependency_input_count": 54,
+  "closure_manifest_path": "docs/implementation/2026-11-17-upstream-transport/bundle-closure-manifest.json",
+  "closure_manifest_sha256": "24571cf624e0ebe1cb736e3c478ed18eef5f4dad257d51651afd7e7d862c72b0",
+  "external_write_count": 0,
+  "commit_push_performed": false,
+  "build_configuration_paths": [
+    "wrangler.jsonc",
+    "rate-policy.json",
+    "scripts/project-rate-policy.mjs",
+    "package.json",
+    "package-lock.json",
+    "tsconfig.json"
+  ]
+}

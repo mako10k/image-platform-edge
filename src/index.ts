@@ -3,18 +3,16 @@ import { createRemoteJWKSet, jwtVerify, type JWTPayload } from "jose";
 import { withBrowserCors } from "./cors.js";
 import { cloudflareRateAdmission, CLOUDFLARE_RATE_POLICY } from "./cloudflare-rate-limit.js";
 import { rateIdentityKey, withRateNotification, type RateAdmission, type RatePolicy } from "./rate-policy.js";
+import { forwardPrivateUpstream, configuredPrivateUpstream, type PrivateUpstream, type PrivateUpstreamEnvironment } from "./upstream-transport.js";
 
 export interface RateLimiter {
   limit(input: { key: string }): Promise<{ success: boolean }>;
 }
 
-export interface GatewayEnv {
+export interface GatewayEnv extends PrivateUpstreamEnvironment {
   WORKOS_ISSUER: string;
   WORKOS_AUDIENCE: string;
   WORKOS_JWKS_URL: string;
-  MODAL_UPSTREAM_URL: string;
-  MODAL_PROXY_KEY: string;
-  MODAL_PROXY_SECRET: string;
   MAX_REQUEST_BYTES: string;
 }
 
@@ -29,26 +27,6 @@ interface VerifiedPrincipal {
 }
 
 type VerifyToken = (token: string, env: GatewayEnv) => Promise<VerifiedPrincipal>;
-
-const PRIVATE_REQUEST_HEADERS = [
-  "cf-connecting-ip",
-  "host",
-  "modal-key",
-  "modal-secret",
-  "x-forwarded-for",
-  "x-forwarded-host",
-  "x-forwarded-proto",
-  "x-principal-id",
-  "x-request-id",
-  "x-tenant-id",
-] as const;
-
-const PRIVATE_RESPONSE_HEADERS = [
-  "modal-key",
-  "modal-secret",
-  "server",
-  "x-modal-*",
-] as const;
 
 const jwksByUrl = new Map<string, ReturnType<typeof createRemoteJWKSet>>();
 
@@ -230,14 +208,11 @@ function validConfiguration(env: GatewayEnv): boolean {
   try {
     const issuer = new URL(env.WORKOS_ISSUER);
     const jwks = new URL(env.WORKOS_JWKS_URL);
-    const upstream = new URL(env.MODAL_UPSTREAM_URL);
+    configuredPrivateUpstream(env);
     return (
       issuer.protocol === "https:" &&
       jwks.protocol === "https:" &&
-      upstream.protocol === "https:" &&
       env.WORKOS_AUDIENCE.trim() !== "" &&
-      env.MODAL_PROXY_KEY !== "" &&
-      env.MODAL_PROXY_SECRET !== "" &&
       Number.isSafeInteger(Number(env.MAX_REQUEST_BYTES)) &&
       Number(env.MAX_REQUEST_BYTES) > 0
     );
@@ -254,6 +229,7 @@ export function createGatewayWithRateAdmission<E extends GatewayEnv>(
   return withBrowserCors(withRateNotification(async function fetchGateway(request: Request, env: E): Promise<Response> {
     const requestId = crypto.randomUUID();
     if (!validConfiguration(env)) return new Response("service unavailable", { status: 503 });
+    const privateUpstream: PrivateUpstream = configuredPrivateUpstream(env);
 
     const declaredLength = request.headers.get("content-length");
     if (declaredLength !== null && Number(declaredLength) > Number(env.MAX_REQUEST_BYTES)) {
@@ -291,46 +267,7 @@ export function createGatewayWithRateAdmission<E extends GatewayEnv>(
       });
     }
 
-    const publicUrl = new URL(request.url);
-    const applicationOwnsRequestId =
-      publicUrl.pathname === "/v4" || publicUrl.pathname.startsWith("/v4/");
-    const upstreamUrl = new URL(env.MODAL_UPSTREAM_URL);
-    upstreamUrl.pathname = publicUrl.pathname;
-    upstreamUrl.search = publicUrl.search;
-    const headers = new Headers(request.headers);
-    for (const name of PRIVATE_REQUEST_HEADERS) headers.delete(name);
-    headers.set("Authorization", bearer.authorization);
-    headers.set("Modal-Key", env.MODAL_PROXY_KEY);
-    headers.set("Modal-Secret", env.MODAL_PROXY_SECRET);
-    if (!applicationOwnsRequestId) headers.set("X-Request-ID", requestId);
-
-    const upstream = await fetch(
-      new Request(upstreamUrl, {
-        method: request.method,
-        headers,
-        ...(body === undefined ? {} : { body }),
-        redirect: "manual",
-      }),
-    );
-    const responseHeaders = new Headers(upstream.headers);
-    for (const name of PRIVATE_RESPONSE_HEADERS) {
-      if (name.endsWith("*")) {
-        const prefix = name.slice(0, -1);
-        const matching: string[] = [];
-        responseHeaders.forEach((_value, headerName) => {
-          if (headerName.startsWith(prefix)) matching.push(headerName);
-        });
-        for (const headerName of matching) responseHeaders.delete(headerName);
-      } else {
-        responseHeaders.delete(name);
-      }
-    }
-    if (!applicationOwnsRequestId) responseHeaders.set("X-Request-ID", requestId);
-    return new Response(upstream.body, {
-      status: upstream.status,
-      statusText: upstream.statusText,
-      headers: responseHeaders,
-    });
+    return forwardPrivateUpstream(request, body, privateUpstream, bearer.authorization, requestId);
   }, configuredPolicy));
 }
 
