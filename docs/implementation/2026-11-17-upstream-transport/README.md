@@ -13,3 +13,15 @@ Owner2026-11-17原文：「では、まず公開APIのVPS切替を進めてく�
 開始HEAD/remoteは `858f489a74145ed9c0cf2fd906ee05af93836f01`、branch `fix/issue-1-scope-parity`。既存video-cors README/r11 candidate/readbackと別worktreeのWIPは維持した。新source/test/docsのみ担当差分。commit/push/remoteSHA/公開versionはまだない。
 
 次操作は指定operatorによるAPI normative契約との照合、正規secret供給、origin/Edge実配置・readback・consumer確認。JobpacketはAPI repo `docs/implementation/2026-11-17-public-api-cutover/edge-job-verification.ja.md`。旧経路で専用CPUJobを受理し、同IDをVPS/旧戻し/再VPS/API再起動後で比較する。新GPU実行0、scope不足/対象無し/cancelraceは別記。API writerとEdge writerの完了を公開成功と混同しない。
+
+## Local lifecycle close (15:29 JST)
+
+rootの出口確認に従い、local実装/109CI/bundle固定/配置担当引渡しの範囲で
+`T_PRIVATE_UPSTREAM_TRANSPORT` をCLI preview→digest writeでdoneにした。
+finish時刻は2026-11-17T15:29:52+09:00、計画最終digestは
+`sha256:462dac0d85970cace6844d4d89d245cadaae0b8379728437138b2a1ed2fda023`。
+check→analyze→nextは全てexit0。旧/新milestone closure（PTDAG208）、新task未seal
+（PTASSURE201）、document checkの新localmilestone未宣言criterion警告（PTMAC102）は保存する。
+作業時刻の間に待機/他担当作業があるため、未計測のactive_time/effortを作っていない。
+local達成は公開受入や最終owner Web確認と別で、その状態はAPI側parent actual/handoffに従う。
+この閉じ操作はGit/remote操作を行わず、保存担当へ差分を引き渡す。
